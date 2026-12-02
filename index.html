@@ -292,6 +292,12 @@
             gap: 20px;
         }
 
+        .grid-reseller {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
         .card {
             background: var(--bg-card);
             border: 1px solid var(--border);
@@ -583,7 +589,7 @@
             <nav aria-label="Primary Navigation">
                 <ul class="nav-links">
                     <li><a href="#subscriptions">Subscriptions 2027</a></li>
-                    <li><a href="#reseller">Reseller Program 2027</a></li>
+                    <li><a href="#reseller">Reseller Panel 2027</a></li>
                     <li><a href="#channels">Channels &amp; Sports</a></li>
                     <li><a href="#setup">Device Setup</a></li>
                     <li><a href="#blog">Blog 2027</a></li>
@@ -605,7 +611,7 @@
                 </p>
                 <div class="hero-actions">
                     <a href="#subscriptions" class="btn btn-primary">View Plans</a>
-                    <a href="#reseller" class="btn btn-outline">Become a Reseller 2027</a>
+                    <a href="#reseller" class="btn btn-outline">Reseller Panel 2027</a>
                     <a href="#whatsapp-trial" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> 24h Free Trial (WhatsApp)</a>
                 </div>
 
@@ -748,15 +754,16 @@
             </div>
         </section>
 
-        <!-- RESELLER PROGRAM 2027 (All credit prices -3€) -->
+        <!-- RESELLER PANEL 2027 (Table + Cards, all credit prices -3€) -->
         <section id="reseller">
             <div class="container">
                 <div class="section-head">
-                    <div class="badge"><i class="fa-solid fa-briefcase"></i> TREX IPTV OFFICIAL RESELLER PROGRAM 2027</div>
-                    <h2>1 Credit = 1 Month · Build Your IPTV Business</h2>
+                    <div class="badge"><i class="fa-solid fa-briefcase"></i> TREX IPTV RESELLER PANEL 2027</div>
+                    <h2>Reseller Panel &amp; Credit Packages · 1 Credit = 1 Month</h2>
                     <p>Free reseller panel setup, no monthly fees, non-expiring credits, instant activation, white label option (for 480+ credits), and 24/7 reseller email support across Europe, USA, Canada, UK, Australia, and 50+ countries.</p>
                 </div>
 
+                <!-- Kept Reseller Panel Table -->
                 <div class="table-wrap">
                     <table>
                         <thead>
@@ -776,7 +783,7 @@
                                 <td><strong>197€</strong></td>
                                 <td>≈ 1.64€</td>
                                 <td>Base price · Free panel · 24/7 support · 120×1-mo or 10×12-mo</td>
-                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Order%20120%20Credits%20(197%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 120 Credits</a></td>
+                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20120%20Credits%20(197%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 120 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>240 Credits</strong></td>
@@ -784,7 +791,7 @@
                                 <td><strong>387€</strong></td>
                                 <td>≈ 1.61€</td>
                                 <td>Save 10€ vs 2×120 · Priority support · 20×12-mo subs</td>
-                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Order%20240%20Credits%20(387%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 240 Credits</a></td>
+                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20240%20Credits%20(387%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 240 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>480 Credits</strong> (POPULAR)</td>
@@ -792,7 +799,7 @@
                                 <td><strong>767€</strong></td>
                                 <td>≈ 1.60€</td>
                                 <td>Save 30€ vs 4×120 · White label option · 40×12-mo subs</td>
-                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Order%20480%20Credits%20(767%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 480 Credits</a></td>
+                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20480%20Credits%20(767%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 480 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>600 Credits</strong></td>
@@ -800,7 +807,7 @@
                                 <td><strong>947€</strong></td>
                                 <td>≈ 1.58€</td>
                                 <td>Save 50€ vs 5×120 · White label + branding · 50×12-mo subs</td>
-                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Order%20600%20Credits%20(947%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 600 Credits</a></td>
+                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20600%20Credits%20(947%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 600 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>1200 Credits</strong> (BEST VALUE)</td>
@@ -808,10 +815,80 @@
                                 <td><strong>1797€</strong></td>
                                 <td>≈ 1.50€</td>
                                 <td>Save 200€ vs 10×120 · Full white label + API · 100×12-mo subs</td>
-                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Order%201200%20Credits%20(1797%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 1200 Credits</a></td>
+                                <td><a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%201200%20Credits%20(1797%E2%82%AC)%20-%202027" style="color: var(--primary); font-weight: 700;">Order 1200 Credits</a></td>
                             </tr>
                         </tbody>
                     </table>
+                </div>
+
+                <!-- Added Reseller Panel Pricing Cards -->
+                <div class="grid-reseller" style="margin-top: 28px;">
+                    <article class="card">
+                        <h3>120 Credits</h3>
+                        <p>120 months of service · ≈ 1.64€ per credit</p>
+                        <div class="price-num">197€ <span>/ 120 credits</span></div>
+                        <ul class="list-clean">
+                            <li><i class="fa-solid fa-check"></i> 120 months to sell</li>
+                            <li><i class="fa-solid fa-check"></i> 120 × 1-mo or 10 × 12-mo subs</li>
+                            <li><i class="fa-solid fa-check"></i> Free reseller panel &amp; 24/7 support</li>
+                            <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
+                        </ul>
+                        <a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20120%20Credits%20(197%E2%82%AC)%20-%202027" class="btn btn-outline">Buy 120 Credits</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>240 Credits</h3>
+                        <p>240 months of service · ≈ 1.61€ per credit</p>
+                        <div class="price-num">387€ <span>/ 240 credits</span></div>
+                        <ul class="list-clean">
+                            <li><i class="fa-solid fa-check"></i> Save 10€ vs 2×120</li>
+                            <li><i class="fa-solid fa-check"></i> 20 × 12-month subs</li>
+                            <li><i class="fa-solid fa-check"></i> Free reseller panel &amp; priority support</li>
+                            <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
+                        </ul>
+                        <a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20240%20Credits%20(387%E2%82%AC)%20-%202027" class="btn btn-outline">Buy 240 Credits</a>
+                    </article>
+
+                    <article class="card">
+                        <div class="badge">POPULAR CHOICE</div>
+                        <h3>480 Credits</h3>
+                        <p>480 months of service · ≈ 1.60€ per credit</p>
+                        <div class="price-num">767€ <span>/ 480 credits</span></div>
+                        <ul class="list-clean">
+                            <li><i class="fa-solid fa-check"></i> Save 30€ vs 4×120</li>
+                            <li><i class="fa-solid fa-check"></i> 40 × 12-month subs</li>
+                            <li><i class="fa-solid fa-check"></i> Free reseller panel &amp; white label option</li>
+                            <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
+                        </ul>
+                        <a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20480%20Credits%20(767%E2%82%AC)%20-%202027" class="btn btn-outline">Buy 480 Credits</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>600 Credits</h3>
+                        <p>600 months of service · ≈ 1.58€ per credit</p>
+                        <div class="price-num">947€ <span>/ 600 credits</span></div>
+                        <ul class="list-clean">
+                            <li><i class="fa-solid fa-check"></i> Save 50€ vs 5×120</li>
+                            <li><i class="fa-solid fa-check"></i> 50 × 12-month subs</li>
+                            <li><i class="fa-solid fa-check"></i> Free panel + white label &amp; branding</li>
+                            <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
+                        </ul>
+                        <a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%20600%20Credits%20(947%E2%82%AC)%20-%202027" class="btn btn-outline">Buy 600 Credits</a>
+                    </article>
+
+                    <article class="card highlight">
+                        <div class="badge">BEST VALUE</div>
+                        <h3>1200 Credits</h3>
+                        <p>1200 months of service · ≈ 1.50€ per credit</p>
+                        <div class="price-num">1797€ <span>/ 1200 credits</span></div>
+                        <ul class="list-clean">
+                            <li><i class="fa-solid fa-check"></i> Save 200€ vs 10×120</li>
+                            <li><i class="fa-solid fa-check"></i> 100 × 12-month subs</li>
+                            <li><i class="fa-solid fa-check"></i> Free panel + full white label &amp; API</li>
+                            <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
+                        </ul>
+                        <a href="mailto:support@iptvtrex.site?subject=Reseller%20Panel%201200%20Credits%20(1797%E2%82%AC)%20-%202027" class="btn btn-primary">Buy 1200 Credits</a>
+                    </article>
                 </div>
 
                 <div class="grid-3" style="margin-top: 24px;">
@@ -1016,11 +1093,11 @@
                                 <option value="Subscription: 3 Months - 32€ (2027)">Subscription: 3 Months – 32€</option>
                                 <option value="Subscription: 6 Months - 47€ (2027)">Subscription: 6 Months – 47€</option>
                                 <option value="Subscription: 12 Months - 70€ (2027)">Subscription: 12 Months – 70€</option>
-                                <option value="Reseller Credits: 120 Credits - 197€ (2027)">Reseller Credits: 120 Credits – 197€</option>
-                                <option value="Reseller Credits: 240 Credits - 387€ (2027)">Reseller Credits: 240 Credits – 387€</option>
-                                <option value="Reseller Credits: 480 Credits - 767€ (2027)">Reseller Credits: 480 Credits – 767€</option>
-                                <option value="Reseller Credits: 600 Credits - 947€ (2027)">Reseller Credits: 600 Credits – 947€</option>
-                                <option value="Reseller Credits: 1200 Credits - 1797€ (2027)">Reseller Credits: 1200 Credits – 1797€</option>
+                                <option value="Reseller Panel: 120 Credits - 197€ (2027)">Reseller Panel: 120 Credits – 197€</option>
+                                <option value="Reseller Panel: 240 Credits - 387€ (2027)">Reseller Panel: 240 Credits – 387€</option>
+                                <option value="Reseller Panel: 480 Credits - 767€ (2027)">Reseller Panel: 480 Credits – 767€</option>
+                                <option value="Reseller Panel: 600 Credits - 947€ (2027)">Reseller Panel: 600 Credits – 947€</option>
+                                <option value="Reseller Panel: 1200 Credits - 1797€ (2027)">Reseller Panel: 1200 Credits – 1797€</option>
                                 <option value="Device Setup & Technical Support (2027)">Device Setup &amp; Technical Support</option>
                             </select>
                         </div>
@@ -1061,7 +1138,7 @@
                         <div class="faq-a">Plans start at 17€ for 1 month, 32€ for 3 months (5 connections), 47€ for 6 months (7-day catch-up), and 70€ for 12 months (5.83€/month, save 71% vs monthly).</div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-q"><span>How does the Reseller Program work (1 credit = 1 month, white label, profits)?</span><i class="fa-solid fa-chevron-down"></i></button>
+                        <button class="faq-q"><span>How does the Reseller Panel work (1 credit = 1 month, white label, profits)?</span><i class="fa-solid fa-chevron-down"></i></button>
                         <div class="faq-a">1 credit = 1 month of service with no monthly panel fees and non-expiring credits. Packages range from 120 credits (197€) up to 1200 credits (1797€), with 40–80% commission potential and white label branding on 480+ credit tiers.</div>
                     </div>
                     <div class="faq-item">

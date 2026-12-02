@@ -355,6 +355,17 @@
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
         }
 
+        .card-wa {
+            cursor: pointer;
+            position: relative;
+        }
+
+        .card-wa:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-bright);
+            box-shadow: 0 16px 34px rgba(16, 185, 129, 0.2);
+        }
+
         .card.highlight {
             border: 2px solid var(--primary);
             background: linear-gradient(180deg, rgba(16, 185, 129, 0.12) 0%, var(--bg-card) 100%);
@@ -450,66 +461,6 @@
             text-align: center;
             border-radius: 8px;
             margin-bottom: 10px;
-        }
-
-        /* Contact Email Form */
-        .email-box {
-            max-width: 780px;
-            margin: 0 auto;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            padding: 32px;
-        }
-
-        .form-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 16px;
-            margin-bottom: 16px;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            margin-bottom: 16px;
-        }
-
-        .form-group label {
-            font-size: 0.88rem;
-            font-weight: 700;
-            color: var(--text-main);
-        }
-
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
-            background: var(--bg-card-alt);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 12px 14px;
-            color: var(--text-main);
-            font-size: 0.92rem;
-            outline: none;
-        }
-
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            border-color: var(--primary);
-        }
-
-        .direct-email-line {
-            margin-top: 14px;
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
-
-        .direct-email-line a {
-            color: var(--primary-bright);
-            font-weight: 700;
-            text-decoration: none;
         }
 
         /* FAQ & Blog */
@@ -657,10 +608,10 @@
                     <li><a href="#channels">Channels &amp; Sports</a></li>
                     <li><a href="#setup">Device Setup</a></li>
                     <li><a href="#blog">Blog 2027</a></li>
-                    <li><a href="#contact-email">Email Support</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                 </ul>
             </nav>
-            <a href="#contact-email" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email Us</a>
+            <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
         </div>
     </header>
 
@@ -680,7 +631,7 @@
                 <div class="badge"><i class="fa-solid fa-dragon"></i> TREX IPTV OFFICIAL 2027 – THE ULTIMATE IPTV PROVIDER</div>
                 <h1>Trex IPTV Official 2027: Best IPTV Service &amp; <span>Reseller Program</span></h1>
                 <p>
-                    Ranked #1 by experts and users for 2027 across USA, UK, Canada, Europe, and Australia—featuring <strong>24,510+ live channels</strong> and <strong>110,000+ VOD</strong> in <strong>4K &amp; 8K</strong> with anti-freeze technology, 99.9% uptime, 1 credit = 1 month reseller panels, and 24/7 email support.
+                    Ranked #1 by experts and users for 2027 across USA, UK, Canada, Europe, and Australia—featuring <strong>24,510+ live channels</strong> and <strong>110,000+ VOD</strong> in <strong>4K &amp; 8K</strong> with anti-freeze technology, 99.9% uptime, 1 credit = 1 month reseller panels, and 24/7 support.
                 </p>
                 <div class="hero-actions">
                     <a href="#subscriptions" class="btn btn-primary">View Plans</a>
@@ -700,7 +651,7 @@
                     <span><i class="fa-solid fa-credit-card"></i> Visa · Mastercard · PayPal</span>
                     <span><i class="fa-solid fa-bolt"></i> Instant Activation</span>
                     <span><i class="fa-solid fa-rotate-left"></i> 7-Day Refund</span>
-                    <span><i class="fa-solid fa-envelope"></i> 24/7 Email Support</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> 24/7 WhatsApp Support</span>
                     <span><i class="fa-solid fa-star"></i> 4.9/5 Rating</span>
                 </div>
             </div>
@@ -712,11 +663,11 @@
                 <div class="section-head">
                     <div class="badge"><i class="fa-solid fa-tag"></i> NEW 2027 PRICING – SAVE UP TO 71%</div>
                     <h2>Trex IPTV Subscription Plans 2027</h2>
-                    <p>Available in Europe, USA, Canada, UK, and Australia with 24,510+ live channels, 110,000+ VOD in 4K &amp; 8K, anti-freeze technology, and 24/7 technical support.</p>
+                    <p>Click any plan card to order directly on WhatsApp with full plan details.</p>
                 </div>
 
                 <div class="grid-4">
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to order: 1 Month Plan (17€ / 1 month) - Billed monthly, Trial / short events, 24,510+ live channels, 4K & 8K streams, 110,000+ VOD, Anti-freeze technology, 24/7 technical support.">
                         <h3>1 Month</h3>
                         <p>Billed monthly · Trial / short events</p>
                         <div class="price-num">17€ <span>/ 1 month</span></div>
@@ -727,10 +678,10 @@
                             <li><i class="fa-solid fa-check"></i> Anti-freeze technology</li>
                             <li><i class="fa-solid fa-check"></i> 24/7 technical support &amp; all devices</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20the%201%20Month%20plan%20(17%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%201%20Month%20Plan%20(17%E2%82%AC%20%2F%201%20month)%20-%20Billed%20monthly%2C%20Trial%20%2F%20short%20events%2C%2024%2C510%2B%20live%20channels%2C%204K%20%26%208K%20streams%2C%20110%2C000%2B%20VOD%2C%20Anti-freeze%20technology%2C%2024%2F7%20technical%20support." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
                     </article>
 
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to order: 3 Months Plan (32€ / 3 months) - Billed quarterly, Football season, Save 42% vs monthly, Premium sports channels, PPV & events included, EPG, 5 connections.">
                         <h3>3 Months</h3>
                         <p>Billed quarterly · Football season</p>
                         <div class="price-num">32€ <span>/ 3 months</span></div>
@@ -741,10 +692,10 @@
                             <li><i class="fa-solid fa-check"></i> Electronic guide (EPG)</li>
                             <li><i class="fa-solid fa-check"></i> 5 connections · Great savings</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20the%203%20Months%20plan%20(32%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%203%20Months%20Plan%20(32%E2%82%AC%20%2F%203%20months)%20-%20Billed%20quarterly%2C%20Football%20season%2C%20Save%2042%25%20vs%20monthly%2C%20Premium%20sports%20channels%2C%20PPV%20%26%20events%20included%2C%20EPG%2C%205%20connections." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
                     </article>
 
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to order: 6 Months Plan (47€ / 6 months) - Billed semi-annually, Cricket / year-end, Save 58% vs monthly, 4K/8K Ultra HD included, All UK/USA/CAN channels, Catch-up TV (7 days), Priority support.">
                         <h3>6 Months</h3>
                         <p>Billed semi-annually · Cricket / year-end</p>
                         <div class="price-num">47€ <span>/ 6 months</span></div>
@@ -755,10 +706,10 @@
                             <li><i class="fa-solid fa-check"></i> Catch-up TV (7 days)</li>
                             <li><i class="fa-solid fa-check"></i> Priority support · Popular choice</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20the%206%20Months%20plan%20(47%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%206%20Months%20Plan%20(47%E2%82%AC%20%2F%206%20months)%20-%20Billed%20semi-annually%2C%20Cricket%20%2F%20year-end%2C%20Save%2058%25%20vs%20monthly%2C%204K%2F8K%20Ultra%20HD%20included%2C%20All%20UK%2FUSA%2FCAN%20channels%2C%20Catch-up%20TV%20(7%20days)%2C%20Priority%20support." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
                     </article>
 
-                    <article class="card highlight">
+                    <article class="card highlight card-wa" data-wa-msg="Hello Trex IPTV, I want to order: 12 Months Plan (70€ / 12 months) - BEST VALUE 2027, 5.83€/month, Save 71% vs monthly, 24,510+ channels 4K/8K, All PPV & sports packages, 110,000+ VOD updates.">
                         <div class="badge">BEST VALUE 2027 · BEST SELLER</div>
                         <h3>12 Months</h3>
                         <p>Billed yearly · 5.83€/month · Save 71% vs monthly</p>
@@ -770,7 +721,7 @@
                             <li><i class="fa-solid fa-check"></i> 110,000+ VOD updates</li>
                             <li><i class="fa-solid fa-check"></i> Only 5.83€/month</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20the%2012%20Months%20plan%20(70%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%2012%20Months%20Plan%20(70%E2%82%AC%20%2F%2012%20months)%20-%20BEST%20VALUE%202027%2C%205.83%E2%82%AC%2Fmonth%2C%20Save%2071%25%20vs%20monthly%2C%2024%2C510%2B%20channels%204K%2F8K%2C%20All%20PPV%20%26%20sports%20packages%2C%20110%2C000%2B%20VOD%20updates." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Buy Now · Instant Activation</a>
                     </article>
                 </div>
 
@@ -833,7 +784,7 @@
                 <div class="section-head">
                     <div class="badge"><i class="fa-solid fa-briefcase"></i> TREX IPTV RESELLER PANEL 2027</div>
                     <h2>Reseller Panel &amp; Credit Packages · 1 Credit = 1 Month</h2>
-                    <p>Free reseller panel setup, no monthly fees, non-expiring credits, instant activation, white label option (for 480+ credits), and 24/7 reseller support across Europe, USA, Canada, UK, Australia, and 50+ countries.</p>
+                    <p>Click any reseller card or order link to message us directly on WhatsApp with full package details.</p>
                 </div>
 
                 <!-- Reseller Panel Table -->
@@ -856,7 +807,7 @@
                                 <td><strong>197€</strong></td>
                                 <td>≈ 1.64€</td>
                                 <td>Base price · Free panel · 24/7 support · 120×1-mo or 10×12-mo</td>
-                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20120%20Reseller%20Credits%20(197%E2%82%AC)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 120 Credits</a></td>
+                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%20120%20Credits%20(197%E2%82%AC%2C%20120%20months%2C%20%E2%89%88%201.64%E2%82%AC%2Fcredit%2C%20Free%20panel%20%26%2024%2F7%20support)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 120 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>240 Credits</strong></td>
@@ -864,7 +815,7 @@
                                 <td><strong>387€</strong></td>
                                 <td>≈ 1.61€</td>
                                 <td>Save 10€ vs 2×120 · Priority support · 20×12-mo subs</td>
-                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20240%20Reseller%20Credits%20(387%E2%82%AC)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 240 Credits</a></td>
+                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%20240%20Credits%20(387%E2%82%AC%2C%20240%20months%2C%20%E2%89%88%201.61%E2%82%AC%2Fcredit%2C%20Save%2010%E2%82%AC%2C%20Priority%20support)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 240 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>480 Credits</strong> (POPULAR)</td>
@@ -872,7 +823,7 @@
                                 <td><strong>767€</strong></td>
                                 <td>≈ 1.60€</td>
                                 <td>Save 30€ vs 4×120 · White label option · 40×12-mo subs</td>
-                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20480%20Reseller%20Credits%20(767%E2%82%AC)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 480 Credits</a></td>
+                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%20480%20Credits%20(767%E2%82%AC%2C%20480%20months%2C%20%E2%89%88%201.60%E2%82%AC%2Fcredit%2C%20Save%2030%E2%82%AC%2C%20White%20label%20option)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 480 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>600 Credits</strong></td>
@@ -880,7 +831,7 @@
                                 <td><strong>947€</strong></td>
                                 <td>≈ 1.58€</td>
                                 <td>Save 50€ vs 5×120 · White label + branding · 50×12-mo subs</td>
-                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%20600%20Reseller%20Credits%20(947%E2%82%AC)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 600 Credits</a></td>
+                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%20600%20Credits%20(947%E2%82%AC%2C%20600%20months%2C%20%E2%89%88%201.58%E2%82%AC%2Fcredit%2C%20Save%2050%E2%82%AC%2C%20White%20label%20%2B%20branding)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 600 Credits</a></td>
                             </tr>
                             <tr>
                                 <td><strong>1200 Credits</strong> (BEST VALUE)</td>
@@ -888,15 +839,15 @@
                                 <td><strong>1797€</strong></td>
                                 <td>≈ 1.50€</td>
                                 <td>Save 200€ vs 10×120 · Full white label + API · 100×12-mo subs</td>
-                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%201200%20Reseller%20Credits%20(1797%E2%82%AC)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 1200 Credits</a></td>
+                                <td><a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20order%3A%201200%20Credits%20(1797%E2%82%AC%2C%201200%20months%2C%20%E2%89%88%201.50%E2%82%AC%2Fcredit%2C%20Save%20200%E2%82%AC%2C%20Full%20white%20label%20%2B%20API)." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); font-weight: 700;"><i class="fa-brands fa-whatsapp"></i> Order 1200 Credits</a></td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <!-- Reseller Panel Pricing Cards (All WhatsApp Icons, No Email) -->
+                <!-- Reseller Panel Pricing Cards (All Clickable via WhatsApp) -->
                 <div class="grid-reseller" style="margin-top: 28px;">
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to buy: 120 Credits (197€ / 120 credits) - 120 months of service, ≈ 1.64€ per credit, 120 × 1-mo or 10 × 12-mo subs, Free reseller panel & 24/7 support, Non-expiring credits.">
                         <h3>120 Credits</h3>
                         <p>120 months of service · ≈ 1.64€ per credit</p>
                         <div class="price-num">197€ <span>/ 120 credits</span></div>
@@ -906,10 +857,10 @@
                             <li><i class="fa-solid fa-check"></i> Free reseller panel &amp; 24/7 support</li>
                             <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%20120%20Reseller%20Credits%20(197%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 120 Credits</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%3A%20120%20Credits%20(197%E2%82%AC%20%2F%20120%20credits)%20-%20120%20months%20of%20service%2C%20%E2%89%88%201.64%E2%82%AC%20per%20credit%2C%20120%20%C3%97%201-mo%20or%2010%20%C3%97%2012-mo%20subs%2C%20Free%20reseller%20panel%20%26%2024%2F7%20support%2C%20Non-expiring%20credits." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 120 Credits</a>
                     </article>
 
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to buy: 240 Credits (387€ / 240 credits) - 240 months of service, ≈ 1.61€ per credit, Save 10€ vs 2×120, 20 × 12-month subs, Free reseller panel & priority support, Non-expiring credits.">
                         <h3>240 Credits</h3>
                         <p>240 months of service · ≈ 1.61€ per credit</p>
                         <div class="price-num">387€ <span>/ 240 credits</span></div>
@@ -919,10 +870,10 @@
                             <li><i class="fa-solid fa-check"></i> Free reseller panel &amp; priority support</li>
                             <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%20240%20Reseller%20Credits%20(387%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 240 Credits</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%3A%20240%20Credits%20(387%E2%82%AC%20%2F%20240%20credits)%20-%20240%20months%20of%20service%2C%20%E2%89%88%201.61%E2%82%AC%20per%20credit%2C%20Save%2010%E2%82%AC%20vs%202%C3%97120%2C%2020%20%C3%97%2012-month%20subs%2C%20Free%20reseller%20panel%20%26%20priority%20support%2C%20Non-expiring%20credits." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 240 Credits</a>
                     </article>
 
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to buy: 480 Credits (767€ / 480 credits) - POPULAR CHOICE, 480 months of service, ≈ 1.60€ per credit, Save 30€ vs 4×120, 40 × 12-month subs, Free reseller panel & white label option, Non-expiring credits.">
                         <div class="badge">POPULAR CHOICE</div>
                         <h3>480 Credits</h3>
                         <p>480 months of service · ≈ 1.60€ per credit</p>
@@ -933,10 +884,10 @@
                             <li><i class="fa-solid fa-check"></i> Free reseller panel &amp; white label option</li>
                             <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%20480%20Reseller%20Credits%20(767%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 480 Credits</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%3A%20480%20Credits%20(767%E2%82%AC%20%2F%20480%20credits)%20-%20POPULAR%20CHOICE%2C%20480%20months%20of%20service%2C%20%E2%89%88%201.60%E2%82%AC%20per%20credit%2C%20Save%2030%E2%82%AC%20vs%204%C3%97120%2C%2040%20%C3%97%2012-month%20subs%2C%20Free%20reseller%20panel%20%26%20white%20label%20option%2C%20Non-expiring%20credits." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 480 Credits</a>
                     </article>
 
-                    <article class="card">
+                    <article class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to buy: 600 Credits (947€ / 600 credits) - 600 months of service, ≈ 1.58€ per credit, Save 50€ vs 5×120, 50 × 12-month subs, Free panel + white label & branding, Non-expiring credits.">
                         <h3>600 Credits</h3>
                         <p>600 months of service · ≈ 1.58€ per credit</p>
                         <div class="price-num">947€ <span>/ 600 credits</span></div>
@@ -946,10 +897,10 @@
                             <li><i class="fa-solid fa-check"></i> Free panel + white label &amp; branding</li>
                             <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%20600%20Reseller%20Credits%20(947%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 600 Credits</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%3A%20600%20Credits%20(947%E2%82%AC%20%2F%20600%20credits)%20-%20600%20months%20of%20service%2C%20%E2%89%88%201.58%E2%82%AC%20per%20credit%2C%20Save%2050%E2%82%AC%20vs%205%C3%97120%2C%2050%20%C3%97%2012-month%20subs%2C%20Free%20panel%20%2B%20white%20label%20%26%20branding%2C%20Non-expiring%20credits." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Buy 600 Credits</a>
                     </article>
 
-                    <article class="card highlight">
+                    <article class="card highlight card-wa" data-wa-msg="Hello Trex IPTV, I want to buy: 1200 Credits (1797€ / 1200 credits) - BEST VALUE, 1200 months of service, ≈ 1.50€ per credit, Save 200€ vs 10×120, 100 × 12-month subs, Free panel + full white label & API, Non-expiring credits.">
                         <div class="badge">BEST VALUE</div>
                         <h3>1200 Credits</h3>
                         <p>1200 months of service · ≈ 1.50€ per credit</p>
@@ -960,20 +911,20 @@
                             <li><i class="fa-solid fa-check"></i> Free panel + full white label &amp; API</li>
                             <li><i class="fa-solid fa-check"></i> Non-expiring credits</li>
                         </ul>
-                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%201200%20Reseller%20Credits%20(1797%E2%82%AC)." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Buy 1200 Credits</a>
+                        <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20buy%3A%201200%20Credits%20(1797%E2%82%AC%20%2F%201200%20credits)%20-%20BEST%20VALUE%2C%201200%20months%20of%20service%2C%20%E2%89%88%201.50%E2%82%AC%20per%20credit%2C%20Save%20200%E2%82%AC%20vs%2010%C3%97120%2C%20100%20%C3%97%2012-month%20subs%2C%20Free%20panel%20%2B%20full%20white%20label%20%26%20API%2C%20Non-expiring%20credits." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Buy 1200 Credits</a>
                     </article>
                 </div>
 
                 <div class="grid-3" style="margin-top: 24px;">
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I am interested in the 120 Credits Reseller package (197€ - 1,843€ profit potential). Please share details.">
                         <h3>Profit Calculator · 120 Credits (197€)</h3>
                         <p>Sell 120 × 1-month @ 17€ = 2,040€ revenue → <strong>1,843€ profit</strong>. Create 1-mo (1 credit), 3-mo (3 credits), 6-mo (6 credits), or 12-mo (12 credits) lines.</p>
                     </div>
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I am interested in the 480 Credits Reseller package (767€ - 7,393€ profit potential + white label). Please share details.">
                         <h3>Profit Calculator · 480 Credits (767€)</h3>
                         <p>Sell 480 × 1-month @ 17€ = 8,160€ revenue → <strong>7,393€ profit</strong>. Includes white label branding and real-time client &amp; credit management.</p>
                     </div>
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I am interested in the 1200 Credits Reseller package (1797€ - up to 18,603€ profit potential + full white label & API). Please share details.">
                         <h3>Profit Calculator · 1200 Credits (1797€)</h3>
                         <p>Sell 100 × 12-month @ 80€ = 8,000€ revenue (<strong>6,203€ profit</strong>) or 1,200 × 1-month @ 17€ = 20,400€ revenue (<strong>18,603€ profit</strong>).</p>
                     </div>
@@ -997,7 +948,7 @@
                 </div>
 
                 <div class="grid-3">
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to ask about the 24,510+ regional & category channels (Europe, North America, Asia & Pacific, Middle East & Africa, 4K).">
                         <h3>Regional &amp; Category Channels</h3>
                         <p><strong>Europe:</strong> UK (BBC, ITV, Sky Sports, BT Sport), Germany (ARD, ZDF, DAZN, Sky DE), France (TF1, M6, beIN Sports), Italy (RAI, Mediaset, Sky IT), Spain (TVE, LaLiga TV).<br>
                         <strong>North America:</strong> USA (ABC, NBC, CBS, ESPN, Fox Sports, NFL Network, NBA TV, HBO, Showtime), Canada (CBC, Sportsnet, TSN, RDS).<br>
@@ -1006,13 +957,13 @@
                         <strong>Genres &amp; 4K:</strong> Entertainment (HBO, AMC, FX, Discovery, Nat Geo), Kids (Disney, Nickelodeon, Cartoon Network, CBeebies), 4K Sports, 4K Movies &amp; 4K Documentary.</p>
                     </div>
 
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to ask about Sports coverage (Premier League, UCL, NFL, NBA, UFC/PPV, F1, Cricket) and the 110,000+ VOD library.">
                         <h3>Sports &amp; 110,000+ VOD Library</h3>
                         <p><strong>Sports (No Extra PPV Fees):</strong> Premier League, UCL, La Liga, Serie A, Bundesliga, World Cup qualifiers, NFL, NBA, MLB, NHL, NCAA, UFC/Boxing PPV, WWE, F1, MotoGP, NASCAR, Tennis, Golf, Rugby, Cricket, IPL, T20 World Cup, Ashes.<br>
                         <strong>VOD Catalog:</strong> Hollywood (Dune 2, Deadpool 3, Oppenheimer, Avatar 3, The Batman 2), Bollywood (Jawan, Animal, Pathaan, Tiger 3, Fighter), K-Drama (Squid Game S2, Crash Landing on You, All of Us Are Dead), Turkish (Diriliş: Ertuğrul, Kuruluş: Osman, Alparslan), and Arabic (Al-Kabeer Awy, Al-Nems, Bab Al-Hara).</p>
                     </div>
 
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I want to check device compatibility (Firestick, Android TV, Smart TV, MAG, Enigma2, iOS, Android, TiviMate, IPTV Smarters Pro).">
                         <h3>Compatible Devices &amp; Reseller Reviews</h3>
                         <p><strong>Devices:</strong> Firestick, Android TV (NVIDIA Shield, Mi Box), Smart TVs (Samsung, LG, Sony), MAG, Enigma2, iOS (iPhone, iPad), Android, Windows/Mac (VLC), Kodi, TiviMate &amp; IPTV Smarters Pro.<br>
                         <strong>Reseller &amp; Customer Feedback:</strong> Ahmed M. (UK), Sarah K. (Canada), Michael T. (Australia), Priya K. (India), and Carlos R. (Spain) highlight the 1 credit = 1 month system, white label branding, 4K streaming, and fast support.</p>
@@ -1030,7 +981,7 @@
                 </div>
 
                 <div class="grid-3">
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I need help setting up Trex IPTV on Amazon Firestick.">
                         <h3>Firestick Setup (4 Steps)</h3>
                         <p><strong>1. Prepare:</strong> Settings → My Fire TV → Developer Options → turn on Apps from Unknown Sources (optional: turn off Collect App Usage Data in Preferences → Privacy).<br>
                         <strong>2. Downloader:</strong> Install Downloader from Amazon App Store and allow permissions.<br>
@@ -1038,7 +989,7 @@
                         <strong>4. Login:</strong> Enter credentials after purchase and start watching.</p>
                     </div>
 
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I need help setting up Trex IPTV on Smart TV (Samsung, LG, Sony).">
                         <h3>Smart TV Setup (Samsung, LG, Sony)</h3>
                         <p><strong>Samsung:</strong> Home → Samsung App Store → install Smart IPTV or IPTV Smarters → enter credentials/playlist.<br>
                         <strong>LG (webOS):</strong> Home → LG Content Store → install IPTV or SS IPTV → configure playlist.<br>
@@ -1046,7 +997,7 @@
                         <strong>Alternative:</strong> Connect via HDMI (Firestick / Android TV box) or screen mirroring.</p>
                     </div>
 
-                    <div class="card">
+                    <div class="card card-wa" data-wa-msg="Hello Trex IPTV, I need technical troubleshooting or buying advice.">
                         <h3>Troubleshooting &amp; Buying Checklist</h3>
                         <p><strong>Buffering:</strong> 25Mbps+ recommended for 4K, use Ethernet over WiFi, close background apps, restart router (30s), or switch server.<br>
                         <strong>Channels / Audio / EPG / Login:</strong> Refresh playlist, clear cache, check audio/player or power cycle, force refresh EPG &amp; timezone, verify username/password or MAC/ID binding.<br>
@@ -1074,61 +1025,61 @@
                 </div>
 
                 <div class="grid-3" id="blogGrid">
-                    <article class="card" data-cat="basics">
+                    <article class="card card-wa" data-cat="basics" data-wa-msg="Hello Trex IPTV, I read 'What is IPTV? Complete Guide 2027' and would like more details or a trial.">
                         <div class="article-meta">IPTV BASICS · 8 min read · 2027</div>
                         <h3>What is IPTV? Complete Guide 2027</h3>
                         <p>Delivers TV over the internet instead of satellite or cable—covering live TV, VOD, 7-day catch-up, pause/rewind, anti-freeze tech, and 99.9% uptime.</p>
                     </article>
 
-                    <article class="card" data-cat="setup">
+                    <article class="card card-wa" data-cat="setup" data-wa-msg="Hello Trex IPTV, I need assistance with 'How to Setup IPTV on Firestick 2027'.">
                         <div class="article-meta">DEVICE SETUP · 10 min read · 2027</div>
                         <h3>How to Setup IPTV on Firestick 2027</h3>
                         <p>Covers enabling Apps from Unknown Sources, installing Downloader, downloading/installing the app or TiviMate / IPTV Smarters Pro, and logging in.</p>
                     </article>
 
-                    <article class="card" data-cat="content">
+                    <article class="card card-wa" data-cat="content" data-wa-msg="Hello Trex IPTV, I want to check the 'Complete IPTV Channels List 2027 - 24,510+ Channels'.">
                         <div class="article-meta">CHANNELS · 12 min read · 2027</div>
                         <h3>Complete IPTV Channels List 2027 - 24,510+ Channels</h3>
                         <p>Breaks down UK, US, European, Asian/Pacific, and Middle East/Africa sports, news, entertainment, kids, and 4K Ultra HD channels.</p>
                     </article>
 
-                    <article class="card" data-cat="basics">
+                    <article class="card card-wa" data-cat="basics" data-wa-msg="Hello Trex IPTV, I want to switch from Cable TV to Trex IPTV in 2027.">
                         <div class="article-meta">COMPARISON · 9 min read · 2027</div>
                         <h3>IPTV vs Cable TV: Why IPTV is Better in 2027</h3>
                         <p>Compares price (from 17€/mo vs cable 50–100€/mo), channel count, portability, catch-up/EPG/DVR features, and 4K quality.</p>
                     </article>
 
-                    <article class="card" data-cat="business">
+                    <article class="card card-wa" data-cat="business" data-wa-msg="Hello Trex IPTV, I would like to try Trex IPTV 2027.">
                         <div class="article-meta">REVIEW · 8 min read · 2027</div>
                         <h3>Best IPTV Service 2027: Why Trex IPTV is #1</h3>
                         <p>Highlights channel &amp; VOD catalog size, anti-freeze servers across Europe, USA &amp; Canada, 24/7 support, multi-device compatibility, and plan pricing.</p>
                     </article>
 
-                    <article class="card" data-cat="business">
+                    <article class="card card-wa" data-cat="business" data-wa-msg="Hello Trex IPTV, I want to start an IPTV Reseller business in 2027. Please send credit options.">
                         <div class="article-meta">BUSINESS · 11 min read · 2027</div>
                         <h3>IPTV Reseller Guide 2027: Start Your Own Business</h3>
                         <p>Explains the 1 credit = 1 month model, 120 to 1200 credit tiers (197€ to 1797€), profit examples, white label branding, and reseller training.</p>
                     </article>
 
-                    <article class="card" data-cat="content">
+                    <article class="card card-wa" data-cat="content" data-wa-msg="Hello Trex IPTV, I am looking for a sports IPTV plan in 2027.">
                         <div class="article-meta">SPORTS · 7 min read · 2027</div>
                         <h3>IPTV for Sports Fans 2027: Never Miss a Game</h3>
                         <p>Covers Premier League, La Liga, Serie A, Bundesliga, UCL, World Cup qualifiers, NFL, NBA, MLB, NHL, NCAA, F1, MotoGP, NASCAR, UFC/Boxing PPV, WWE, and Cricket/IPL.</p>
                     </article>
 
-                    <article class="card" data-cat="setup">
+                    <article class="card card-wa" data-cat="setup" data-wa-msg="Hello Trex IPTV, I need help setting up IPTV on my Smart TV (Samsung, LG, Sony).">
                         <div class="article-meta">SMART TV · 8 min read · 2027</div>
                         <h3>How to Setup IPTV on Smart TV (Samsung, LG, Sony)</h3>
                         <p>Instructions for Samsung (Smart IPTV / IPTV Smarters), LG webOS (IPTV / SS IPTV), Sony Android TV (TiviMate / IPTV Smarters Pro), HDMI, and screen mirroring.</p>
                     </article>
 
-                    <article class="card" data-cat="setup">
+                    <article class="card card-wa" data-cat="setup" data-wa-msg="Hello Trex IPTV, I need help troubleshooting an IPTV issue.">
                         <div class="article-meta">TECHNICAL · 9 min read · 2027</div>
                         <h3>IPTV Troubleshooting Guide: Fix Common Issues</h3>
                         <p>Solutions for buffering (25Mbps+ for 4K, Ethernet, router restart, server switch), channels not loading, no sound/video, EPG timezone/refresh, and login errors.</p>
                     </article>
 
-                    <article class="card" data-cat="basics">
+                    <article class="card card-wa" data-cat="basics" data-wa-msg="Hello Trex IPTV, I want help choosing the right 2027 plan or 24h free trial.">
                         <div class="article-meta">BUYING GUIDE · 10 min read · 2027</div>
                         <h3>IPTV Buying Guide 2027: How to Choose the Best Service</h3>
                         <p>Evaluates channel selection, 4K &amp; anti-freeze tech, device compatibility, 24/7 support, pricing, 24-hour free trials, reseller program, and Visa/Mastercard/PayPal payments.</p>
@@ -1137,63 +1088,8 @@
             </div>
         </section>
 
-        <!-- EMAIL CONTACT & ORDERS 2027 -->
-        <section id="contact-email" class="surface">
-            <div class="container">
-                <div class="section-head">
-                    <div class="badge"><i class="fa-solid fa-envelope-open-text"></i> DIRECT EMAIL SUPPORT &amp; ORDERS 2027</div>
-                    <h2>Contact Trex IPTV via Email</h2>
-                    <p>Send a subscription request, reseller credit inquiry, or setup question directly to our email desk.</p>
-                </div>
-
-                <div class="email-box">
-                    <form id="emailComposerForm">
-                        <div class="form-grid">
-                            <div class="form-group">
-                                <label for="clientName">Your Name</label>
-                                <input type="text" id="clientName" placeholder="Enter your name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="clientEmail">Your Email Address</label>
-                                <input type="email" id="clientEmail" placeholder="you@example.com" required>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="inquiryType">Request Type (2027 Pricing)</label>
-                            <select id="inquiryType">
-                                <option value="Subscription: 1 Month - 17€ (2027)">Subscription: 1 Month – 17€</option>
-                                <option value="Subscription: 3 Months - 32€ (2027)">Subscription: 3 Months – 32€</option>
-                                <option value="Subscription: 6 Months - 47€ (2027)">Subscription: 6 Months – 47€</option>
-                                <option value="Subscription: 12 Months - 70€ (2027)">Subscription: 12 Months – 70€</option>
-                                <option value="Reseller Panel: 120 Credits - 197€ (2027)">Reseller Panel: 120 Credits – 197€</option>
-                                <option value="Reseller Panel: 240 Credits - 387€ (2027)">Reseller Panel: 240 Credits – 387€</option>
-                                <option value="Reseller Panel: 480 Credits - 767€ (2027)">Reseller Panel: 480 Credits – 767€</option>
-                                <option value="Reseller Panel: 600 Credits - 947€ (2027)">Reseller Panel: 600 Credits – 947€</option>
-                                <option value="Reseller Panel: 1200 Credits - 1797€ (2027)">Reseller Panel: 1200 Credits – 1797€</option>
-                                <option value="Device Setup & Technical Support (2027)">Device Setup &amp; Technical Support</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="messageBody">Device / Notes</label>
-                            <textarea id="messageBody" rows="4" placeholder="Mention your device (Firestick, Smart TV, Android, iOS, MAG) or reseller details..."></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">
-                            <i class="fa-solid fa-paper-plane"></i> Send via Email (support@iptvtrex.site)
-                        </button>
-                    </form>
-
-                    <p class="direct-email-line">
-                        Direct Email: <a href="mailto:support@iptvtrex.site">support@iptvtrex.site</a> · WhatsApp: <a href="https://wa.me/212656591625" target="_blank" rel="noopener noreferrer">+212 656 591 625</a> · Website: <a href="https://www.iptvtrex.site/">www.iptvtrex.site</a>
-                    </p>
-                </div>
-            </div>
-        </section>
-
         <!-- FAQ 2027 -->
-        <section id="faq">
+        <section id="faq" class="surface">
             <div class="container">
                 <div class="section-head">
                     <div class="badge"><i class="fa-solid fa-circle-question"></i> TREX IPTV FAQ 2027</div>
@@ -1225,7 +1121,7 @@
                 </div>
 
                 <div class="trust-strip" style="margin-top: 28px;">
-                    <span><i class="fa-solid fa-envelope"></i> 24/7 Email Support</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> 24/7 WhatsApp Support</span>
                     <span><i class="fa-solid fa-lock"></i> Secure Payment</span>
                     <span><i class="fa-solid fa-bolt"></i> Instant Activation</span>
                     <span><i class="fa-solid fa-rotate-left"></i> 7-Day Refund</span>
@@ -1269,20 +1165,21 @@
                     <a href="#faq">FAQ</a>
                     <a href="#blog">Blog</a>
                     <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20need%20support." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> +212 656 591 625</a>
-                    <a href="mailto:support@iptvtrex.site">support@iptvtrex.site</a>
-                    <p>Europe / USA / Canada / UK / Australia · 24/7 Email Support</p>
+                    <p>Europe / USA / Canada / UK / Australia · 24/7 WhatsApp Support</p>
                 </div>
             </div>
 
             <div class="footer-seo">
                 Free trial is available via WhatsApp (<a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20a%20free%20trial." target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">+212 656 591 625</a>).<br>
-                &copy; 2027 Trex IPTV Official (www.iptvtrex.site). All rights reserved. · Home | Pricing | FAQ | Blog | WhatsApp: +212 656 591 625 | Email: support@iptvtrex.site<br>
+                &copy; 2027 Trex IPTV Official (www.iptvtrex.site). All rights reserved. · Home | Pricing | FAQ | Blog | WhatsApp: +212 656 591 625<br>
                 Trex IPTV 2027 · Best IPTV service 2027 · IPTV Europe USA Canada UK Australia · 24,510+ channels · 4K 8K · Sports · Movies · Series · Reseller program 2027 · 1 credit = 1 month · 120 credits 197€ · 240 credits 387€ · 480 credits 767€ · 600 credits 947€ · 1200 credits 1797€ · 1 Month 17€ · 3 Months 32€ · 6 Months 47€ · 12 Months 70€
             </div>
         </div>
     </footer>
 
     <script>
+        const WA_NUMBER = "212656591625";
+
         document.querySelectorAll('.faq-item').forEach(item => {
             item.querySelector('.faq-q').addEventListener('click', () => {
                 const open = item.classList.contains('open');
@@ -1305,22 +1202,21 @@
             });
         });
 
-        const emailForm = document.getElementById('emailComposerForm');
-        if (emailForm) {
-            emailForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const name = document.getElementById('clientName').value.trim();
-                const email = document.getElementById('clientEmail').value.trim();
-                const inquiry = document.getElementById('inquiryType').value;
-                const notes = document.getElementById('messageBody').value.trim();
+        document.querySelectorAll('.card-wa').forEach(card => {
+            card.addEventListener('click', (e) => {
+                if (e.target.closest('a')) return;
+                const customMsg = card.getAttribute('data-wa-msg');
+                const title = card.querySelector('h3')?.innerText.trim() || '';
+                const price = card.querySelector('.price-num')?.innerText.replace(/\s+/g, ' ').trim() || '';
+                const details = Array.from(card.querySelectorAll('p, li'))
+                    .map(el => el.innerText.trim())
+                    .filter(Boolean)
+                    .join(' | ');
 
-                const subject = encodeURIComponent(`${inquiry} - ${name}`);
-                const body = encodeURIComponent(
-                    `Name: ${name}\nEmail: ${email}\nWebsite: https://www.iptvtrex.site/\nRequest: ${inquiry}\n\nDetails:\n${notes}`
-                );
-                window.location.href = `mailto:support@iptvtrex.site?subject=${subject}&body=${body}`;
+                const message = customMsg || `Hello Trex IPTV, I am interested in: ${title}${price ? ' (' + price + ')' : ''} - ${details}`;
+                window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
             });
-        }
+        });
     </script>
 </body>
 </html>

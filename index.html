@@ -3,30 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trex IPTV | High-Definition Live TV & VOD Streaming</title>
-    <meta name="description" content="Explore Trex IPTV features including live channels, VOD libraries, 4K/FHD/HEVC quality, EPG, catch-up, M3U & Xtream Codes support, multi-device compatibility, and reseller panels.">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-    <!-- Google Fonts: Plus Jakarta Sans -->
+    <!-- Primary SEO Meta Tags (2027 Standard) -->
+    <title>Trex IPTV 2027 | 4K Live TV, VOD Streaming, M3U &amp; Xtream Codes</title>
+    <meta name="description" content="Complete 2027 guide and portal for Trex IPTV: 20,000+ live channels, 80,000+ VOD titles, 4K/FHD/HEVC quality, EPG, Catch-up, M3U &amp; Xtream Codes setup, multi-device plans, and Reseller Panels.">
+    <meta name="keywords" content="Trex IPTV, Trex IPTV 2027, IPTV subscription, 4K IPTV, M3U playlist, Xtream Codes API, TiviMate, IPTV Smarters, IPTV Reseller Panel, EPG, Catch-up TV">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://example.com/">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Trex IPTV 2027 | 4K Live Channels &amp; VOD Streaming">
+    <meta property="og:description" content="Stream live TV and on-demand movies &amp; series in 4K/HEVC across Smart TV, Android, Fire TV, iOS, and MAG devices.">
+    <meta property="og:site_name" content="Trex IPTV">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Trex IPTV 2027 | High-Definition Live TV &amp; VOD">
+    <meta name="twitter:description" content="Explore Trex IPTV features, supported protocols (M3U &amp; Xtream Codes), multi-connection plans, and reseller dashboards.">
+
+    <!-- Structured Data: JSON-LD (FAQPage & Software/Service Schema for Rich Snippets) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Trex IPTV",
+          "url": "https://example.com/",
+          "description": "Internet Protocol Television streaming service featuring live channels, VOD libraries, EPG, Catch-up, and multi-device compatibility."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is there a single official website for Trex IPTV?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No single centralized official portal governs all Trex IPTV offers. Multiple independent storefronts and resellers market Trex IPTV packages with varying channel counts, pricing, and refund policies."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which protocols and IPTV players are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Trex IPTV works with standard M3U playlists, Xtream Codes API credentials, and MAG Stalker portals across players like TiviMate, IPTV Smarters, and IBO Player."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do advertised channel counts guarantee constant stream uptime?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Large advertised channel and VOD numbers vary by vendor and do not guarantee uninterrupted playback on every channel, especially during peak traffic hours or live sports broadcasts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What legal and security precautions should users take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Legality depends on local laws and broadcast rights in your country. Always install IPTV player apps from official app stores, avoid unverified APK files, and never share account credentials."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
         :root {
-            --bg-dark: #090b10;
-            --bg-card: #121622;
-            --bg-card-hover: #181e2e;
+            --bg-main: #07090e;
+            --bg-surface: #0f131d;
+            --bg-surface-alt: #161c2b;
             --primary: #f59e0b;
-            --accent: #3b82f6;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border-color: rgba(255, 255, 255, 0.08);
-            --gradient-gold: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
-            --gradient-bg: radial-gradient(circle at top left, rgba(245, 158, 11, 0.12), transparent 45%),
-                           radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.1), transparent 45%);
+            --primary-glow: rgba(245, 158, 11, 0.28);
+            --secondary: #38bdf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border: rgba(255, 255, 255, 0.08);
+            --gradient-brand: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+            --gradient-mesh: radial-gradient(circle at 15% 15%, rgba(245, 158, 11, 0.12), transparent 40%),
+                             radial-gradient(circle at 85% 25%, rgba(56, 189, 248, 0.1), transparent 40%);
         }
 
         * {
@@ -38,73 +106,79 @@
         }
 
         body {
-            background-color: var(--bg-dark);
-            background-image: var(--gradient-bg);
-            color: var(--text-main);
+            background-color: var(--bg-main);
+            background-image: var(--gradient-mesh);
+            color: var(--text-primary);
             line-height: 1.65;
             overflow-x: hidden;
         }
 
         .container {
-            width: 90%;
-            max-width: 1240px;
+            width: 92%;
+            max-width: 1260px;
             margin: 0 auto;
         }
 
-        /* --- Navigation --- */
+        /* --- Navbar --- */
         header {
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(9, 11, 16, 0.88);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--border-color);
-            padding: 16px 0;
+            background: rgba(7, 9, 14, 0.88);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+            padding: 15px 0;
         }
 
-        .nav-wrapper {
+        .nav-bar {
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        .logo {
+        .brand {
             display: flex;
             align-items: center;
             gap: 10px;
             font-size: 1.55rem;
             font-weight: 800;
+            color: var(--text-primary);
             text-decoration: none;
-            color: var(--text-main);
-            letter-spacing: 0.4px;
+            letter-spacing: -0.3px;
         }
 
-        .logo span {
-            background: var(--gradient-gold);
+        .brand span {
+            background: var(--gradient-brand);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
-        .logo i {
+        .brand i {
             color: var(--primary);
         }
 
-        .nav-links {
+        .nav-menu {
             display: flex;
             list-style: none;
             gap: 26px;
         }
 
-        .nav-links a {
-            color: var(--text-muted);
+        .nav-menu a {
+            color: var(--text-secondary);
             text-decoration: none;
+            font-size: 0.94rem;
             font-weight: 600;
-            font-size: 0.95rem;
             transition: 0.25s;
         }
 
-        .nav-links a:hover {
+        .nav-menu a:hover {
             color: var(--primary);
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 12px;
+            align-items: center;
         }
 
         .btn {
@@ -112,246 +186,272 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            padding: 12px 24px;
+            padding: 11px 22px;
             border-radius: 10px;
             font-weight: 700;
+            font-size: 0.94rem;
             text-decoration: none;
-            transition: all 0.25s ease;
             cursor: pointer;
+            transition: all 0.25s ease;
             border: none;
-            font-size: 0.96rem;
         }
 
         .btn-primary {
-            background: var(--gradient-gold);
-            color: #090b10;
-            box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+            background: var(--gradient-brand);
+            color: #07090e;
+            box-shadow: 0 8px 22px var(--primary-glow);
         }
 
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(245, 158, 11, 0.38);
+            box-shadow: 0 12px 28px rgba(245, 158, 11, 0.42);
         }
 
-        .btn-outline {
+        .btn-ghost {
             background: rgba(255, 255, 255, 0.04);
-            color: var(--text-main);
-            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            border: 1px solid var(--border);
         }
 
-        .btn-outline:hover {
+        .btn-ghost:hover {
             border-color: var(--primary);
             background: rgba(245, 158, 11, 0.08);
         }
 
         /* --- Hero --- */
         .hero {
-            padding: 86px 0 68px;
+            padding: 84px 0 64px;
             text-align: center;
         }
 
-        .badge {
+        .pill-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
             background: rgba(245, 158, 11, 0.12);
-            border: 1px solid rgba(245, 158, 11, 0.3);
+            border: 1px solid rgba(245, 158, 11, 0.32);
             color: var(--primary);
             padding: 6px 16px;
-            border-radius: 50px;
-            font-size: 0.85rem;
+            border-radius: 999px;
+            font-size: 0.84rem;
             font-weight: 700;
             margin-bottom: 22px;
         }
 
         .hero h1 {
-            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-size: clamp(2.2rem, 5vw, 3.75rem);
             font-weight: 800;
-            line-height: 1.18;
-            margin-bottom: 20px;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            max-width: 920px;
+            margin: 0 auto 20px;
         }
 
         .hero h1 span {
-            background: var(--gradient-gold);
+            background: var(--gradient-brand);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
-        .hero p {
-            max-width: 760px;
+        .hero-lead {
+            max-width: 780px;
             margin: 0 auto 34px;
-            color: var(--text-muted);
+            color: var(--text-secondary);
             font-size: 1.08rem;
         }
 
-        .hero-actions {
+        .hero-buttons {
             display: flex;
             justify-content: center;
             gap: 14px;
             flex-wrap: wrap;
-            margin-bottom: 56px;
+            margin-bottom: 54px;
         }
 
-        .stats-grid {
+        .metrics-bar {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 20px;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
             border-radius: 18px;
-            padding: 28px;
+            padding: 26px;
         }
 
-        .stat-item h3 {
-            font-size: 1.9rem;
+        .metric-card h2 {
+            font-size: 1.85rem;
             font-weight: 800;
             color: var(--primary);
         }
 
-        .stat-item p {
-            margin: 4px 0 0;
-            font-size: 0.92rem;
-            color: var(--text-muted);
+        .metric-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-top: 4px;
         }
 
-        /* --- Sections --- */
+        /* --- Section Commons --- */
         section {
-            padding: 78px 0;
+            padding: 76px 0;
         }
 
-        .section-header {
+        .section-head {
             text-align: center;
-            max-width: 700px;
-            margin: 0 auto 52px;
+            max-width: 720px;
+            margin: 0 auto 50px;
         }
 
-        .section-header h2 {
-            font-size: 2.2rem;
+        .section-head h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.35rem);
             font-weight: 800;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
-        .section-header p {
-            color: var(--text-muted);
+        .section-head p {
+            color: var(--text-secondary);
             font-size: 1rem;
         }
 
-        /* --- Features --- */
-        .features-grid {
+        /* --- Features Grid --- */
+        .grid-3 {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
             gap: 24px;
         }
 
-        .feature-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
+        .card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
             border-radius: 16px;
             padding: 30px;
             transition: 0.25s ease;
         }
 
-        .feature-card:hover {
+        .card:hover {
             transform: translateY(-5px);
-            background: var(--bg-card-hover);
+            background: var(--bg-surface-alt);
             border-color: rgba(245, 158, 11, 0.35);
         }
 
-        .feature-icon {
-            width: 52px;
-            height: 52px;
+        .icon-box {
+            width: 50px;
+            height: 50px;
             border-radius: 12px;
             background: rgba(245, 158, 11, 0.12);
             color: var(--primary);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.35rem;
+            font-size: 1.3rem;
             margin-bottom: 18px;
         }
 
-        .feature-card h3 {
-            font-size: 1.22rem;
+        .card h3 {
+            font-size: 1.2rem;
             margin-bottom: 10px;
         }
 
-        .feature-card p {
-            color: var(--text-muted);
+        .card p {
+            color: var(--text-secondary);
             font-size: 0.94rem;
         }
 
-        /* --- Devices & Protocols --- */
-        .devices-section {
-            background: rgba(18, 22, 34, 0.55);
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
+        /* --- Devices & Setup Tabs --- */
+        .surface-band {
+            background: rgba(15, 19, 29, 0.65);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
         }
 
         .devices-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-            gap: 18px;
-            text-align: center;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 16px;
+            margin-bottom: 34px;
         }
 
-        .device-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
+        .device-tile {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
             border-radius: 14px;
-            padding: 24px 16px;
+            padding: 22px 14px;
+            text-align: center;
             transition: 0.25s;
         }
 
-        .device-box:hover {
+        .device-tile:hover {
             border-color: var(--primary);
-            transform: translateY(-3px);
         }
 
-        .device-box i {
+        .device-tile i {
             font-size: 2rem;
             color: var(--primary);
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
 
-        .device-box h4 {
+        .device-tile h4 {
             font-size: 1rem;
             margin-bottom: 4px;
         }
 
-        .device-box span {
+        .device-tile span {
             font-size: 0.82rem;
-            color: var(--text-muted);
+            color: var(--text-secondary);
         }
 
-        .protocols-bar {
-            margin-top: 32px;
+        .protocol-pills {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
             gap: 12px;
         }
 
-        .protocol-tag {
-            background: rgba(59, 130, 246, 0.12);
-            border: 1px solid rgba(59, 130, 246, 0.28);
-            color: #93c5fd;
+        .protocol-pill {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            color: #7dd3fc;
             padding: 8px 16px;
             border-radius: 8px;
             font-size: 0.88rem;
             font-weight: 600;
         }
 
-        /* --- Pricing --- */
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 26px;
-            align-items: stretch;
+        /* --- Interactive Pricing --- */
+        .connection-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 38px;
+            flex-wrap: wrap;
         }
 
-        .price-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
+        .conn-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .conn-btn.active {
+            background: var(--gradient-brand);
+            color: #07090e;
+            border-color: transparent;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+            gap: 24px;
+        }
+
+        .plan-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
             border-radius: 20px;
             padding: 34px 28px;
             display: flex;
@@ -359,59 +459,87 @@
             position: relative;
         }
 
-        .price-card.popular {
+        .plan-card.featured {
             border: 2px solid var(--primary);
-            background: linear-gradient(180deg, rgba(245, 158, 11, 0.08) 0%, var(--bg-card) 100%);
+            background: linear-gradient(180deg, rgba(245, 158, 11, 0.08) 0%, var(--bg-surface) 100%);
         }
 
-        .popular-badge {
+        .ribbon {
             position: absolute;
             top: -13px;
             left: 50%;
             transform: translateX(-50%);
-            background: var(--gradient-gold);
-            color: #090b10;
-            font-weight: 800;
+            background: var(--gradient-brand);
+            color: #07090e;
             font-size: 0.78rem;
+            font-weight: 800;
             padding: 4px 14px;
-            border-radius: 50px;
+            border-radius: 999px;
         }
 
-        .price-amount {
-            font-size: 2.5rem;
+        .price-tag {
+            font-size: 2.55rem;
             font-weight: 800;
             margin: 14px 0;
         }
 
-        .price-amount span {
+        .price-tag span {
             font-size: 0.95rem;
             font-weight: 500;
-            color: var(--text-muted);
+            color: var(--text-secondary);
         }
 
-        .price-features {
+        .plan-list {
             list-style: none;
-            margin: 20px 0 30px;
+            margin: 18px 0 30px;
             flex-grow: 1;
         }
 
-        .price-features li {
+        .plan-list li {
             display: flex;
             align-items: center;
             gap: 10px;
             margin-bottom: 12px;
-            color: #cbd5e1;
             font-size: 0.93rem;
+            color: #cbd5e1;
         }
 
-        .price-features li i {
+        .plan-list li i {
             color: #10b981;
         }
 
-        /* --- Reseller --- */
-        .reseller-box {
-            background: linear-gradient(135deg, #161d2f 0%, #0f131f 100%);
-            border: 1px solid rgba(245, 158, 11, 0.3);
+        /* --- Buyer Considerations & Transparency --- */
+        .advisory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        .advisory-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--primary);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .advisory-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .advisory-card p {
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+        }
+
+        /* --- Reseller Panel --- */
+        .reseller-panel {
+            background: linear-gradient(135deg, #151c2e 0%, #0c101a 100%);
+            border: 1px solid rgba(245, 158, 11, 0.32);
             border-radius: 22px;
             padding: 44px;
             display: flex;
@@ -421,38 +549,38 @@
             flex-wrap: wrap;
         }
 
-        .reseller-content {
-            max-width: 660px;
+        .reseller-text {
+            max-width: 670px;
         }
 
-        .reseller-content h2 {
-            font-size: 1.9rem;
+        .reseller-text h2 {
+            font-size: 1.95rem;
             margin-bottom: 10px;
         }
 
-        .reseller-content p {
-            color: var(--text-muted);
+        .reseller-text p {
+            color: var(--text-secondary);
         }
 
         /* --- FAQ --- */
-        .faq-container {
-            max-width: 820px;
+        .faq-wrap {
+            max-width: 840px;
             margin: 0 auto;
         }
 
-        .faq-item {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
+        .faq-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
             border-radius: 12px;
             margin-bottom: 12px;
             overflow: hidden;
         }
 
-        .faq-question {
+        .faq-btn {
             width: 100%;
             background: none;
             border: none;
-            color: var(--text-main);
+            color: var(--text-primary);
             padding: 18px 22px;
             text-align: left;
             font-size: 1rem;
@@ -463,58 +591,57 @@
             cursor: pointer;
         }
 
-        .faq-answer {
-            padding: 0 22px 18px;
-            color: var(--text-muted);
-            font-size: 0.94rem;
+        .faq-content {
             display: none;
-            border-top: 1px solid rgba(255, 255, 255, 0.04);
-            padding-top: 12px;
+            padding: 12px 22px 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-secondary);
+            font-size: 0.94rem;
         }
 
-        .faq-item.active .faq-answer {
+        .faq-box.open .faq-content {
             display: block;
         }
 
-        .faq-item.active .faq-question i {
+        .faq-box.open .faq-btn i {
             transform: rotate(180deg);
             color: var(--primary);
         }
 
         /* --- Footer --- */
         footer {
-            background: #06080c;
-            border-top: 1px solid var(--border-color);
+            background: #040609;
+            border-top: 1px solid var(--border);
             padding: 56px 0 28px;
         }
 
-        .footer-grid {
+        .footer-cols {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 32px;
-            margin-bottom: 36px;
+            margin-bottom: 34px;
         }
 
-        .footer-col h4 {
+        .footer-cols h4 {
             font-size: 1.05rem;
             margin-bottom: 14px;
         }
 
-        .footer-col p, .footer-col a {
-            color: var(--text-muted);
+        .footer-cols p, .footer-cols a {
+            color: var(--text-secondary);
             font-size: 0.9rem;
             text-decoration: none;
             display: block;
             margin-bottom: 8px;
         }
 
-        .footer-col a:hover {
+        .footer-cols a:hover {
             color: var(--primary);
         }
 
-        .disclaimer-box {
+        .legal-notice {
             background: rgba(255, 255, 255, 0.02);
-            border: 1px solid var(--border-color);
+            border: 1px solid var(--border);
             border-radius: 10px;
             padding: 16px 20px;
             font-size: 0.83rem;
@@ -522,17 +649,17 @@
             margin-bottom: 22px;
         }
 
-        .copyright {
+        .copy {
             text-align: center;
             color: #64748b;
             font-size: 0.86rem;
         }
 
         @media (max-width: 768px) {
-            .nav-links {
+            .nav-menu {
                 display: none;
             }
-            .reseller-box {
+            .reseller-panel {
                 padding: 28px 20px;
             }
         }
@@ -541,330 +668,402 @@
 <body>
 
     <header>
-        <div class="container nav-wrapper">
-            <a href="#" class="logo">
+        <div class="container nav-bar">
+            <a href="#" class="brand">
                 <i class="fa-solid fa-crown"></i>
                 TREX <span>IPTV</span>
             </a>
-            <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#devices">Devices</a></li>
-                <li><a href="#pricing">Plans</a></li>
-                <li><a href="#reseller">Resellers</a></li>
-                <li><a href="#faq">FAQ</a></li>
-            </ul>
-            <a href="#pricing" class="btn btn-primary">Get Started</a>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-menu">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#devices">Devices &amp; Players</a></li>
+                    <li><a href="#pricing">Plans</a></li>
+                    <li><a href="#reseller">Reseller Panel</a></li>
+                    <li><a href="#advisory">Buyer Guide</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-cta">
+                <a href="#pricing" class="btn btn-primary">Explore Plans</a>
+            </div>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="container">
-            <div class="badge">
-                <i class="fa-solid fa-bolt"></i> Internet Protocol Television &amp; VOD Streaming
-            </div>
-            <h1>Stream Live TV &amp; On-Demand Content with <span>Trex IPTV</span></h1>
-            <p>
-                Access live television channels and video-on-demand (VOD) movies and series over the internet without satellite dishes or traditional cable—supporting HD, FHD, 4K, and HEVC encoding across compatible media players.
-            </p>
-            <div class="hero-actions">
-                <a href="#pricing" class="btn btn-primary">
-                    <i class="fa-solid fa-play"></i> View Subscription Plans
-                </a>
-                <a href="#trial" class="btn btn-outline">
-                    <i class="fa-solid fa-flask"></i> Request Trial Access
-                </a>
-            </div>
-
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <h3>20,000+</h3>
-                    <p>Promoted Live Channels (varies by vendor)</p>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="pill-badge">
+                    <i class="fa-solid fa-satellite-dish"></i> Next-Gen Internet Protocol Television (2027)
                 </div>
-                <div class="stat-item">
-                    <h3>80,000+</h3>
-                    <p>VOD Movies &amp; Series Catalog</p>
-                </div>
-                <div class="stat-item">
-                    <h3>4K / HEVC</h3>
-                    <p>Multi-Resolution &amp; Efficient Compression</p>
-                </div>
-                <div class="stat-item">
-                    <h3>EPG &amp; Catch-Up</h3>
-                    <p>Program Guides &amp; Replay (provider-dependent)</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="features">
-        <div class="container">
-            <div class="section-header">
-                <h2>Core Service Features</h2>
-                <p>Key technical capabilities and streaming options commonly offered across Trex IPTV packages.</p>
-            </div>
-
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-tv"></i></div>
-                    <h3>Live Channels &amp; VOD Library</h3>
-                    <p>Broad channel lineups alongside extensive on-demand libraries covering movies, series, sports, news, and entertainment.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div>
-                    <h3>HD, FHD, 4K &amp; HEVC Support</h3>
-                    <p>Adaptive stream resolutions with H.265 (HEVC) compression support to balance visual clarity and bandwidth efficiency.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-calendar-days"></i></div>
-                    <h3>Electronic Program Guide (EPG)</h3>
-                    <p>Browse scheduled shows and live broadcasts directly inside supported IPTV player interfaces.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
-                    <h3>Catch-Up Functionality</h3>
-                    <p>Replay past broadcasts on supported channels where catch-up windows are enabled by the provider.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-server"></i></div>
-                    <h3>Stream Stability &amp; Load Balancing</h3>
-                    <p>Multi-server routing designed to maintain consistent playback, while accounting for peak traffic and live sports demand.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
-                    <h3>Flexible Connection Limits</h3>
-                    <p>Subscription tiers defined by duration (1, 6, or 12 months) and concurrent connection allowances.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="devices" class="devices-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Supported Devices &amp; Protocols</h2>
-                <p>Compatible with standard IPTV playlists, APIs, and media player applications across operating systems.</p>
-            </div>
-
-            <div class="devices-grid">
-                <div class="device-box">
-                    <i class="fa-solid fa-display"></i>
-                    <h4>Smart TVs</h4>
-                    <span>Samsung, LG, Android TV</span>
-                </div>
-                <div class="device-box">
-                    <i class="fa-brands fa-android"></i>
-                    <h4>Android &amp; TV Boxes</h4>
-                    <span>Phones, tablets &amp; boxes</span>
-                </div>
-                <div class="device-box">
-                    <i class="fa-brands fa-amazon"></i>
-                    <h4>Fire TV</h4>
-                    <span>Fire TV Stick &amp; Fire OS</span>
-                </div>
-                <div class="device-box">
-                    <i class="fa-brands fa-apple"></i>
-                    <h4>iOS &amp; Apple TV</h4>
-                    <span>iPhone, iPad &amp; tvOS</span>
-                </div>
-                <div class="device-box">
-                    <i class="fa-solid fa-laptop"></i>
-                    <h4>Desktop</h4>
-                    <span>Windows &amp; macOS players</span>
-                </div>
-                <div class="device-box">
-                    <i class="fa-solid fa-microchip"></i>
-                    <h4>MAG Devices</h4>
-                    <span>Portal &amp; set-top boxes</span>
-                </div>
-            </div>
-
-            <div class="protocols-bar">
-                <span class="protocol-tag"><i class="fa-solid fa-check"></i> M3U Playlists</span>
-                <span class="protocol-tag"><i class="fa-solid fa-check"></i> Xtream Codes API</span>
-                <span class="protocol-tag"><i class="fa-solid fa-check"></i> TiviMate, IPTV Smarters &amp; IBO Player Compatible</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="pricing">
-        <div class="container">
-            <div class="section-header">
-                <h2>Subscription Plans</h2>
-                <p>Compare duration options and connection terms before selecting a package.</p>
-            </div>
-
-            <div class="pricing-grid">
-                <div class="price-card">
-                    <h3>1 Month Plan</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">Short-term access &amp; service testing</p>
-                    <div class="price-amount">$12 <span>/ month</span></div>
-                    <ul class="price-features">
-                        <li><i class="fa-solid fa-circle-check"></i> Live channels &amp; VOD catalog</li>
-                        <li><i class="fa-solid fa-circle-check"></i> HD, FHD &amp; 4K stream options</li>
-                        <li><i class="fa-solid fa-circle-check"></i> EPG &amp; Catch-up where supported</li>
-                        <li><i class="fa-solid fa-circle-check"></i> M3U &amp; Xtream Codes credentials</li>
-                        <li><i class="fa-solid fa-circle-check"></i> 1 simultaneous connection</li>
-                    </ul>
-                    <a href="#order" class="btn btn-outline" style="width: 100%;">Select 1 Month</a>
-                </div>
-
-                <div class="price-card popular">
-                    <div class="popular-badge">Best Value</div>
-                    <h3>12 Months Plan</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">Full-year subscription package</p>
-                    <div class="price-amount">$55 <span>/ year</span></div>
-                    <ul class="price-features">
-                        <li><i class="fa-solid fa-circle-check"></i> Full live channels &amp; VOD library</li>
-                        <li><i class="fa-solid fa-circle-check"></i> HD, FHD, 4K &amp; HEVC support</li>
-                        <li><i class="fa-solid fa-circle-check"></i> EPG &amp; Catch-up where supported</li>
-                        <li><i class="fa-solid fa-circle-check"></i> M3U &amp; Xtream Codes credentials</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Priority support &amp; renewal options</li>
-                    </ul>
-                    <a href="#order" class="btn btn-primary" style="width: 100%;">Select 12 Months</a>
-                </div>
-
-                <div class="price-card">
-                    <h3>6 Months Plan</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">Semi-annual subscription term</p>
-                    <div class="price-amount">$32 <span>/ 6 months</span></div>
-                    <ul class="price-features">
-                        <li><i class="fa-solid fa-circle-check"></i> Live channels &amp; VOD catalog</li>
-                        <li><i class="fa-solid fa-circle-check"></i> HD, FHD &amp; 4K stream options</li>
-                        <li><i class="fa-solid fa-circle-check"></i> EPG &amp; Catch-up where supported</li>
-                        <li><i class="fa-solid fa-circle-check"></i> M3U &amp; Xtream Codes credentials</li>
-                        <li><i class="fa-solid fa-circle-check"></i> 1 simultaneous connection</li>
-                    </ul>
-                    <a href="#order" class="btn btn-outline" style="width: 100%;">Select 6 Months</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="reseller">
-        <div class="container">
-            <div class="reseller-box">
-                <div class="reseller-content">
-                    <div class="badge" style="margin-bottom: 10px;">
-                        <i class="fa-solid fa-briefcase"></i> Reseller Program
-                    </div>
-                    <h2>Reseller Panels &amp; Distribution</h2>
-                    <p>
-                        Manage customer subscriptions, generate trial lines, and monitor credit balances through dedicated reseller dashboards offered by participating distributors.
-                    </p>
-                </div>
-                <div>
-                    <a href="#contact-reseller" class="btn btn-primary">
-                        <i class="fa-solid fa-rocket"></i> Inquire About Reseller Access
+                <h1>Live Channels &amp; On-Demand Streaming with <span>Trex IPTV</span></h1>
+                <p class="hero-lead">
+                    Delivering live television broadcasts and extensive Video-on-Demand (VOD) movies and series directly over the internet—replacing traditional satellite dishes and cable setups with HD, FHD, 4K, and HEVC streaming.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-primary">
+                        <i class="fa-solid fa-play"></i> Compare Subscriptions
+                    </a>
+                    <a href="#advisory" class="btn btn-ghost">
+                        <i class="fa-solid fa-shield-halved"></i> Read Buyer &amp; Security Guide
                     </a>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="faq">
-        <div class="container">
-            <div class="section-header">
-                <h2>Frequently Asked Questions</h2>
-                <p>Important details regarding vendors, stream stability, devices, and legal compliance.</p>
-            </div>
-
-            <div class="faq-container">
-                <div class="faq-item active">
-                    <button class="faq-question">
-                        <span>Is there a single official website for Trex IPTV?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer">
-                        No single centralized official portal governs all listings. Multiple storefronts and resellers market Trex IPTV with varying channel counts, pricing, support hours, and refund policies.
+                <div class="metrics-bar">
+                    <div class="metric-card">
+                        <h2>20,000+</h2>
+                        <p>Live TV Channels (varies by distributor)</p>
                     </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Do advertised channel and VOD counts guarantee constant stream stability?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer">
-                        Promotional numbers vary by seller and do not guarantee permanent availability or uninterrupted playback on every stream, especially during peak hours or major live sports events.
+                    <div class="metric-card">
+                        <h2>80,000+</h2>
+                        <p>VOD Movies, Series &amp; Sports Replays</p>
                     </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>How do I configure the service on my device?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer">
-                        Enter your M3U playlist URL, Xtream Codes login details, or MAG portal address into a compatible IPTV player on your Smart TV, Android/Fire TV device, mobile device, or computer.
+                    <div class="metric-card">
+                        <h2>4K / HEVC</h2>
+                        <p>H.265 Compression &amp; Multi-Bitrate Streams</p>
                     </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>What security and legal considerations apply?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-                    <div class="faq-answer">
-                        Legality depends on local laws and broadcast rights in your jurisdiction. Avoid installing unverified APK files from unknown sources, and keep account credentials private rather than sharing login details.
+                    <div class="metric-card">
+                        <h2>EPG + Catch-Up</h2>
+                        <p>Electronic Guide &amp; Program Replay Support</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Core Features -->
+        <section id="features">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Core Technical Features</h2>
+                    <p>Everything commonly packaged within Trex IPTV subscriptions and media player integrations.</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card">
+                        <div class="icon-box"><i class="fa-solid fa-tv"></i></div>
+                        <h3>Live TV &amp; Extensive VOD</h3>
+                        <p>Access tens of thousands of international live channels alongside categorized on-demand libraries featuring movies, series, documentaries, and live sports.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-box"><i class="fa-solid fa-film"></i></div>
+                        <h3>HD, FHD, 4K &amp; HEVC Quality</h3>
+                        <p>Supports multiple resolutions including HD, Full HD, and 4K (plus select 8K/HEVC feeds depending on source encoding) to match your available bandwidth.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-box"><i class="fa-solid fa-calendar-week"></i></div>
+                        <h3>Electronic Program Guide (EPG)</h3>
+                        <p>Integrated TV schedule metadata allowing viewers to check current and upcoming broadcasts directly inside supported IPTV players.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-box"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                        <h3>Catch-Up Replay Feature</h3>
+                        <p>Revisit previously aired programs on supported channels where catch-up retention is enabled by the service provider.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-box"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>M3U &amp; Xtream Codes API</h3>
+                        <p>Universal login compatibility via standard M3U playlist URLs, Xtream Codes API credentials, and MAG portal MAC activation.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-box"><i class="fa-solid fa-users-gear"></i></div>
+                        <h3>Scalable Connection Tiers</h3>
+                        <p>Choose subscription durations from 1 month to 12+ months with single or multi-connection allowances for household devices.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Devices & Players -->
+        <section id="devices" class="surface-band">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Device &amp; Application Compatibility</h2>
+                    <p>Trex IPTV playlists and logins run seamlessly across major operating systems and third-party IPTV players.</p>
+                </div>
+
+                <div class="devices-grid">
+                    <div class="device-tile">
+                        <i class="fa-solid fa-display"></i>
+                        <h4>Smart TVs</h4>
+                        <span>Samsung Tizen, LG webOS, Android TV</span>
+                    </div>
+                    <div class="device-tile">
+                        <i class="fa-brands fa-android"></i>
+                        <h4>Android &amp; TV Boxes</h4>
+                        <span>Smartphones, Tablets, Nvidia Shield</span>
+                    </div>
+                    <div class="device-tile">
+                        <i class="fa-brands fa-amazon"></i>
+                        <h4>Amazon Fire TV</h4>
+                        <span>Fire TV Stick 4K, Cube &amp; Fire OS</span>
+                    </div>
+                    <div class="device-tile">
+                        <i class="fa-brands fa-apple"></i>
+                        <h4>iOS &amp; Apple TV</h4>
+                        <span>iPhone, iPad &amp; tvOS Apps</span>
+                    </div>
+                    <div class="device-tile">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h4>Windows &amp; macOS</h4>
+                        <span>Desktop Media Players &amp; Web</span>
+                    </div>
+                    <div class="device-tile">
+                        <i class="fa-solid fa-microchip"></i>
+                        <h4>MAG Set-Top Boxes</h4>
+                        <span>MAG / Stalker Middleware Portals</span>
+                    </div>
+                </div>
+
+                <div class="protocol-pills">
+                    <span class="protocol-pill"><i class="fa-solid fa-check"></i> TiviMate Compatible</span>
+                    <span class="protocol-pill"><i class="fa-solid fa-check"></i> IPTV Smarters Pro</span>
+                    <span class="protocol-pill"><i class="fa-solid fa-check"></i> IBO Player &amp; XCIPTV</span>
+                    <span class="protocol-pill"><i class="fa-solid fa-check"></i> M3U / M3U8 &amp; Xtream Codes</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Pricing -->
+        <section id="pricing">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Subscription Plans &amp; Connections</h2>
+                    <p>Select the number of simultaneous connections to view corresponding subscription tiers.</p>
+                </div>
+
+                <div class="connection-switcher" role="group" aria-label="Simultaneous Connections">
+                    <button class="conn-btn active" data-conn="1">1 Connection (1 Device)</button>
+                    <button class="conn-btn" data-conn="2">2 Connections (2 Devices)</button>
+                    <button class="conn-btn" data-conn="3">3 Connections (3 Devices)</button>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="plan-card">
+                        <h3>1 Month Access</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Short-term testing and monthly flexibility</p>
+                        <div class="price-tag" data-base="12">$12 <span>/ month</span></div>
+                        <ul class="plan-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Live TV Channels &amp; VOD Library</li>
+                            <li><i class="fa-solid fa-circle-check"></i> HD, FHD, 4K &amp; HEVC Streams</li>
+                            <li><i class="fa-solid fa-circle-check"></i> EPG &amp; Catch-Up (where supported)</li>
+                            <li><i class="fa-solid fa-circle-check"></i> M3U &amp; Xtream Codes Delivery</li>
+                            <li class="conn-label"><i class="fa-solid fa-circle-check"></i> 1 Simultaneous Connection</li>
+                        </ul>
+                        <a href="#order" class="btn btn-ghost" style="width: 100%;">Choose 1 Month</a>
+                    </div>
+
+                    <div class="plan-card featured">
+                        <div class="ribbon">Most Popular</div>
+                        <h3>12 Months Access</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Full-year package with maximum savings</p>
+                        <div class="price-tag" data-base="55">$55 <span>/ year</span></div>
+                        <ul class="plan-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Full Live TV &amp; VOD Catalog</li>
+                            <li><i class="fa-solid fa-circle-check"></i> HD, FHD, 4K &amp; HEVC Compression</li>
+                            <li><i class="fa-solid fa-circle-check"></i> EPG &amp; Catch-Up Support</li>
+                            <li><i class="fa-solid fa-circle-check"></i> M3U, Xtream Codes &amp; MAG Support</li>
+                            <li class="conn-label"><i class="fa-solid fa-circle-check"></i> 1 Simultaneous Connection</li>
+                        </ul>
+                        <a href="#order" class="btn btn-primary" style="width: 100%;">Choose 12 Months</a>
+                    </div>
+
+                    <div class="plan-card">
+                        <h3>6 Months Access</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">Balanced semi-annual subscription</p>
+                        <div class="price-tag" data-base="32">$32 <span>/ 6 months</span></div>
+                        <ul class="plan-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Live TV Channels &amp; VOD Library</li>
+                            <li><i class="fa-solid fa-circle-check"></i> HD, FHD, 4K &amp; HEVC Streams</li>
+                            <li><i class="fa-solid fa-circle-check"></i> EPG &amp; Catch-Up (where supported)</li>
+                            <li><i class="fa-solid fa-circle-check"></i> M3U &amp; Xtream Codes Delivery</li>
+                            <li class="conn-label"><i class="fa-solid fa-circle-check"></i> 1 Simultaneous Connection</li>
+                        </ul>
+                        <a href="#order" class="btn btn-ghost" style="width: 100%;">Choose 6 Months</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reseller Panel -->
+        <section id="reseller">
+            <div class="container">
+                <div class="reseller-panel">
+                    <div class="reseller-text">
+                        <div class="pill-badge" style="margin-bottom: 10px;">
+                            <i class="fa-solid fa-briefcase"></i> Reseller Dashboard
+                        </div>
+                        <h2>Trex IPTV Reseller Panels</h2>
+                        <p>
+                            Independent distributors and resellers can manage client lines, generate short-term trial accounts, extend subscriptions, and monitor credit balances through a centralized web-based reseller panel.
+                        </p>
+                    </div>
+                    <div>
+                        <a href="#contact-reseller" class="btn btn-primary">
+                            <i class="fa-solid fa-sliders"></i> Request Reseller Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buyer Considerations & Transparency -->
+        <section id="advisory" class="surface-band">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Important Buyer &amp; Security Considerations</h2>
+                    <p>Essential points to verify before purchasing or configuring any IPTV subscription.</p>
+                </div>
+
+                <div class="advisory-grid">
+                    <div class="advisory-card">
+                        <h3><i class="fa-solid fa-store" style="color: var(--primary);"></i> Multiple Independent Vendors</h3>
+                        <p>There is no single centralized official website governing all Trex IPTV offers. Various storefronts and resellers operate independently with different pricing, channel lists, and refund policies.</p>
+                    </div>
+
+                    <div class="advisory-card">
+                        <h3><i class="fa-solid fa-signal" style="color: var(--primary);"></i> Real-World Stream Stability</h3>
+                        <p>Advertised channel and VOD figures do not guarantee permanent availability or zero buffering on every stream, particularly during peak evening hours or major live sports events.</p>
+                    </div>
+
+                    <div class="advisory-card">
+                        <h3><i class="fa-solid fa-scale-balanced" style="color: var(--primary);"></i> Legal &amp; Device Security</h3>
+                        <p>Legality depends on local copyright and broadcast regulations in your jurisdiction. Download player apps strictly from official app stores, avoid unverified APK files, and keep credentials private.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Clear answers regarding setup, compatibility, performance, and account safety.</p>
+                </div>
+
+                <div class="faq-wrap">
+                    <div class="faq-box open">
+                        <button class="faq-btn">
+                            <span>Is there a single official website for Trex IPTV?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            No single centralized official portal controls all Trex IPTV listings. Multiple marketplaces and independent resellers offer packages under the Trex IPTV name with differing prices, channel counts, and support terms.
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <button class="faq-btn">
+                            <span>Which protocols and IPTV players are supported?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            Trex IPTV subscriptions typically deliver M3U playlist links, Xtream Codes API credentials (Server URL, Username, Password), or MAG portal activation for use in apps like TiviMate, IPTV Smarters, and IBO Player.
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <button class="faq-btn">
+                            <span>Do advertised channel counts guarantee constant stream uptime?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            Large advertised numbers of live channels and VOD titles vary by vendor and do not guarantee permanent availability or uninterrupted playback on every stream, especially during peak traffic or live sporting events.
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <button class="faq-btn">
+                            <span>What legal and security precautions should users take?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-content">
+                            Legality depends on local laws and broadcast rights in your country. Always install media player applications from trusted official app stores, avoid sideloading unknown APK files, and never share account credentials across shared accounts.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <a href="#" class="logo" style="margin-bottom: 12px;">
+            <div class="footer-cols">
+                <div>
+                    <a href="#" class="brand" style="margin-bottom: 12px;">
                         <i class="fa-solid fa-crown"></i>
                         TREX <span>IPTV</span>
                     </a>
-                    <p>Information and landing page template covering IPTV streaming features, protocols, devices, plans, and reseller options.</p>
+                    <p>Comprehensive 2027 overview covering live TV &amp; VOD streaming, supported protocols, compatible devices, subscription tiers, and reseller panels.</p>
                 </div>
 
-                <div class="footer-col">
-                    <h4>Sections</h4>
-                    <a href="#features">Features</a>
-                    <a href="#devices">Devices &amp; Protocols</a>
+                <div>
+                    <h4>Navigation</h4>
+                    <a href="#features">Technical Features</a>
+                    <a href="#devices">Devices &amp; Players</a>
                     <a href="#pricing">Subscription Plans</a>
                     <a href="#reseller">Reseller Panel</a>
                 </div>
 
-                <div class="footer-col">
-                    <h4>Guidance</h4>
+                <div>
+                    <h4>Resources</h4>
+                    <a href="#advisory">Buyer &amp; Security Guide</a>
                     <a href="#faq">FAQ</a>
-                    <a href="#setup">Player Setup</a>
-                    <a href="#terms">Terms</a>
-                    <a href="#privacy">Privacy</a>
+                    <a href="#terms">Terms of Use</a>
+                    <a href="#privacy">Privacy Policy</a>
                 </div>
             </div>
 
-            <div class="disclaimer-box">
-                <strong>Disclaimer &amp; Compliance Notice:</strong> Streaming availability, channel counts, EPG, catch-up, and pricing vary across sellers and providers. Users are responsible for complying with applicable local laws and broadcast rights in their region. Download media player apps only from trusted official stores and avoid sharing account credentials.
+            <div class="legal-notice">
+                <strong>Compliance &amp; Transparency Notice:</strong> Trex IPTV offers are distributed across independent resellers and storefronts; channel lineups, EPG availability, catch-up windows, and pricing vary by vendor. Users are solely responsible for ensuring compliance with local laws and broadcast rights in their jurisdiction. Install player apps only from official stores and safeguard your login credentials.
             </div>
 
-            <div class="copyright">
-                &copy; 2026 Trex IPTV Landing Page. All rights reserved.
+            <div class="copy">
+                &copy; 2027 Trex IPTV Portal. All rights reserved.
             </div>
         </div>
     </footer>
 
     <script>
-        const faqItems = document.querySelectorAll('.faq-item');
-        faqItems.forEach(item => {
-            const btn = item.querySelector('.faq-question');
+        // Interactive FAQ Accordion
+        document.querySelectorAll('.faq-box').forEach(box => {
+            box.querySelector('.faq-btn').addEventListener('click', () => {
+                const isOpen = box.classList.contains('open');
+                document.querySelectorAll('.faq-box').forEach(b => b.classList.remove('open'));
+                if (!isOpen) box.classList.add('open');
+            });
+        });
+
+        // Interactive Multi-Connection Pricing Switcher
+        const connButtons = document.querySelectorAll('.conn-btn');
+        const priceTags = document.querySelectorAll('.price-tag');
+        const connLabels = document.querySelectorAll('.conn-label');
+
+        const multipliers = { 1: 1, 2: 1.75, 3: 2.4 };
+
+        connButtons.forEach(btn => {
             btn.addEventListener('click', () => {
-                const isActive = item.classList.contains('active');
-                faqItems.forEach(i => i.classList.remove('active'));
-                if (!isActive) {
-                    item.classList.add('active');
-                }
+                connButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const count = parseInt(btn.getAttribute('data-conn'), 10);
+                const mult = multipliers[count];
+
+                priceTags.forEach(tag => {
+                    const base = parseFloat(tag.getAttribute('data-base'));
+                    const period = tag.querySelector('span').outerHTML;
+                    const updated = Math.round(base * mult);
+                    tag.innerHTML = `$${updated} ${period}`;
+                });
+
+                connLabels.forEach(label => {
+                    label.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${count} Simultaneous Connection${count > 1 ? 's' : ''}`;
+                });
             });
         });
     </script>

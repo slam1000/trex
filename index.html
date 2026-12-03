@@ -121,65 +121,159 @@
             margin: 0 auto;
         }
 
-        /* Header */
+        /* =========================================
+           HEADER & NAVIGATION (NEW STYLE)
+        ========================================= */
         header {
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(6, 10, 9, 0.92);
-            backdrop-filter: blur(16px);
-            border-bottom: 1px solid var(--border);
-            padding: 13px 0;
+            background: #0a0f14; /* لون داكن مطابق للصورة */
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 15px 0;
         }
 
         .nav-wrap {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 16px;
         }
 
         .logo {
             display: inline-flex;
             align-items: center;
             gap: 11px;
-            font-size: 1.48rem;
+            font-size: 1.6rem;
             font-weight: 800;
             letter-spacing: -0.02em;
             color: var(--text-main);
             text-decoration: none;
         }
 
-        .trex-logo-svg {
-            width: 40px;
-            height: 40px;
-            flex-shrink: 0;
-            filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.35));
+        .logo img {
+            height: 40px; /* حجم الشعار */
+            width: auto;
         }
 
-        .logo span {
-            background: var(--grad-trex);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
+        /* إخفاء شريط الروابط القديم */
         .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 20px;
-            flex-wrap: wrap;
+            display: none; 
         }
 
-        .nav-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
+        /* زر القائمة Hamburger */
+        .menu-btn {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-size: 1.5rem;
+            width: 45px;
+            height: 45px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
             transition: 0.2s;
         }
 
-        .nav-links a:hover { color: var(--primary-bright); }
+        .menu-btn:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--primary);
+        }
 
+        /* =========================================
+           SIDEBAR (القائمة الجانبية)
+        ========================================= */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s;
+        }
+
+        .overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: -320px; /* مخفية افتراضياً */
+            width: 300px;
+            height: 100%;
+            background: #0f172a; /* لون كحلي داكن مطابق للصورة */
+            z-index: 1002;
+            padding: 30px 20px;
+            transition: 0.3s ease-in-out;
+            box-shadow: 4px 0 15px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar.active {
+            left: 0;
+        }
+
+        .sidebar-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .sidebar-logo {
+            margin-bottom: 40px;
+            text-align: left;
+        }
+
+        .sidebar-logo img {
+            height: 45px;
+        }
+
+        .sidebar-nav {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .sidebar-nav li a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+            text-decoration: none;
+            font-size: 1.05rem;
+            font-weight: 600;
+            padding: 15px 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            transition: 0.2s;
+        }
+
+        .sidebar-nav li a:hover {
+            color: var(--accent); /* لون برتقالي عند التمرير */
+            padding-left: 15px; /* حركة بسيطة */
+        }
+
+        .sidebar-nav li a i {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* =========================================
+           REST OF THE STYLES (CARDS, SECTIONS)
+        ========================================= */
         .btn {
             display: inline-flex;
             align-items: center;
@@ -251,29 +345,11 @@
             margin-bottom: 16px;
         }
 
-        /* Hero */
+        /* Hero Section */
         .hero {
             padding: 78px 0 58px;
             text-align: center;
             position: relative;
-        }
-
-        .hero-emblem {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 76px;
-            height: 76px;
-            border-radius: 22px;
-            background: linear-gradient(145deg, rgba(16, 185, 129, 0.16), rgba(12, 20, 18, 0.95));
-            border: 1px solid rgba(52, 211, 153, 0.35);
-            margin-bottom: 18px;
-            box-shadow: 0 12px 32px rgba(16, 185, 129, 0.18);
-        }
-
-        .hero-emblem .trex-logo-svg {
-            width: 50px;
-            height: 50px;
         }
 
         .hero h1 {
@@ -320,26 +396,10 @@
         .stat-box h3 { font-size: 1.65rem; font-weight: 800; color: var(--primary-bright); }
         .stat-box p { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
 
-        /* Cards & Grids */
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 22px;
-        }
-
-        .grid-4 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 20px;
-            align-items: stretch;
-        }
-
-        .grid-reseller {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-            align-items: stretch;
-        }
+        /* Grids and Cards */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; align-items: stretch; }
+        .grid-reseller { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; align-items: stretch; }
 
         .card {
             background: var(--bg-card);
@@ -366,37 +426,14 @@
         .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
         .card p { color: var(--text-muted); font-size: 0.93rem; }
 
-        .price-num {
-            font-size: 2.2rem;
-            font-weight: 800;
-            color: var(--primary-bright);
-            margin: 10px 0;
-        }
-
+        .price-num { font-size: 2.2rem; font-weight: 800; color: var(--primary-bright); margin: 10px 0; }
         .price-num span { font-size: 0.9rem; color: var(--text-muted); font-weight: 600; }
 
-        .list-clean {
-            list-style: none;
-            margin: 14px 0 22px;
-            flex-grow: 1;
-        }
-
-        .list-clean li {
-            font-size: 0.9rem;
-            color: #d1e2dc;
-            margin-bottom: 9px;
-            display: flex;
-            gap: 8px;
-            align-items: flex-start;
-        }
-
+        .list-clean { list-style: none; margin: 14px 0 22px; flex-grow: 1; }
+        .list-clean li { font-size: 0.9rem; color: #d1e2dc; margin-bottom: 9px; display: flex; gap: 8px; align-items: flex-start; }
         .list-clean li i { color: var(--primary-bright); margin-top: 3px; }
 
-        /* أزرار الواتساب داخل البطاقات */
-        .card .btn {
-            margin-top: auto; /* يضمن بقاء الزر في أسفل البطاقة */
-            width: 100%;
-        }
+        .card .btn { margin-top: auto; width: 100%; }
 
         .surface {
             background: rgba(12, 20, 18, 0.72);
@@ -405,189 +442,56 @@
         }
 
         /* Tables */
-        .table-wrap {
-            overflow-x: auto;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            margin-bottom: 32px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            min-width: 680px;
-        }
-
-        th, td {
-            padding: 14px 16px;
-            text-align: left;
-            border-bottom: 1px solid var(--border);
-            font-size: 0.92rem;
-        }
-
-        th {
-            background: var(--bg-card-alt);
-            color: var(--text-main);
-            font-weight: 700;
-        }
-
+        .table-wrap { overflow-x: auto; background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; margin-bottom: 32px; }
+        table { width: 100%; border-collapse: collapse; min-width: 680px; }
+        th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+        th { background: var(--bg-card-alt); color: var(--text-main); font-weight: 700; }
         td { color: var(--text-muted); }
         tr:last-child td { border-bottom: none; }
 
         /* Steps */
-        .steps-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-        }
-
-        .step-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 22px;
-        }
-
-        .step-num {
-            display: inline-block;
-            background: var(--grad-btn);
-            color: #ffffff;
-            font-weight: 800;
-            width: 30px;
-            height: 30px;
-            line-height: 30px;
-            text-align: center;
-            border-radius: 8px;
-            margin-bottom: 10px;
-        }
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+        .step-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+        .step-num { display: inline-block; background: var(--grad-btn); color: #ffffff; font-weight: 800; width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 8px; margin-bottom: 10px; }
 
         /* FAQ & Blog */
         .faq-list { max-width: 880px; margin: 0 auto; }
-
-        .faq-item {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            margin-bottom: 10px;
-            overflow: hidden;
-        }
-
-        .faq-q {
-            width: 100%;
-            background: none;
-            border: none;
-            color: var(--text-main);
-            padding: 16px 20px;
-            text-align: left;
-            font-weight: 700;
-            font-size: 0.96rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            cursor: pointer;
-        }
-
-        .faq-a {
-            display: none;
-            padding: 12px 20px 16px;
-            border-top: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.92rem;
-        }
-
+        .faq-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+        .faq-q { width: 100%; background: none; border: none; color: var(--text-main); padding: 16px 20px; text-align: left; font-weight: 700; font-size: 0.96rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+        .faq-a { display: none; padding: 12px 20px 16px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.92rem; }
         .faq-item.open .faq-a { display: block; }
         .faq-item.open .faq-q i { transform: rotate(180deg); color: var(--primary-bright); }
 
-        .filter-bar {
-            display: flex;
-            justify-content: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin-bottom: 28px;
-        }
+        .filter-bar { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+        .filter-btn { background: var(--bg-card); border: 1px solid var(--border); color: var(--text-muted); padding: 8px 14px; border-radius: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer; transition: 0.2s; }
+        .filter-btn.active { background: var(--grad-btn); color: #ffffff; border-color: transparent; }
+        .article-meta { font-size: 0.8rem; color: var(--primary-bright); font-weight: 700; margin-bottom: 6px; }
 
-        .filter-btn {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            color: var(--text-muted);
-            padding: 8px 14px;
-            border-radius: 8px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: 0.2s;
-        }
-
-        .filter-btn.active {
-            background: var(--grad-btn);
-            color: #ffffff;
-            border-color: transparent;
-        }
-
-        .article-meta {
-            font-size: 0.8rem;
-            color: var(--primary-bright);
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-
-        .trust-strip {
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-            flex-wrap: wrap;
-            margin-top: 22px;
-            font-size: 0.88rem;
-            color: var(--text-muted);
-        }
-
+        .trust-strip { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 22px; font-size: 0.88rem; color: var(--text-muted); }
         .trust-strip i { color: var(--primary-bright); }
 
-        footer {
-            background: #030605;
-            border-top: 1px solid var(--border);
-            padding: 54px 0 28px;
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 28px;
-            margin-bottom: 28px;
-        }
-
+        footer { background: #030605; border-top: 1px solid var(--border); padding: 54px 0 28px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; margin-bottom: 28px; }
         .footer-grid h4 { margin-bottom: 12px; font-size: 1rem; color: var(--text-main); }
-        .footer-grid p, .footer-grid a {
-            color: var(--text-muted);
-            font-size: 0.88rem;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 7px;
-        }
+        .footer-grid p, .footer-grid a { color: var(--text-muted); font-size: 0.88rem; text-decoration: none; display: block; margin-bottom: 7px; }
         .footer-grid a:hover { color: var(--primary-bright); }
-
-        .footer-seo {
-            border-top: 1px solid var(--border);
-            padding-top: 18px;
-            font-size: 0.82rem;
-            color: #5d736c;
-            text-align: center;
-        }
+        .footer-seo { border-top: 1px solid var(--border); padding-top: 18px; font-size: 0.82rem; color: #5d736c; text-align: center; }
 
         @media (max-width: 820px) {
-            .nav-links { display: none; }
-            .hero h1 { font-size: 2rem; }
             section { padding: 50px 0; }
         }
     </style>
 </head>
 <body>
 
+    <!-- =========================================
+         HEADER (النمط الجديد المطابق للصورة)
+    ========================================= -->
     <header>
         <div class="container nav-wrap">
+            <!-- الشعار (استبدل الرابط بصورة الشعار الخاصة بك) -->
             <a href="#top" class="logo">
-                <svg class="trex-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="T-Rex Dinosaur Logo">
+                <svg class="trex-logo-svg" style="width:40px; height:40px;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                         <linearGradient id="trexGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
                             <stop offset="0%" stop-color="#34d399"/>
@@ -598,38 +502,45 @@
                     <path d="M35 8C25.5 8 19 14 19 22.5V27H14C11.2 27 9 29.2 9 32V36.5H20.5V41H14.5V45H21.5V54H28V44.5H33.5V54H40V41.5L47 36.5C51.2 33.5 53 28.8 53 23.5C53 14.5 45.2 8 35 8Z" fill="url(#trexGrad)"/>
                     <path d="M12 36.5L14.2 33.5L16.5 36.5L18.8 33.5L21 36.5" stroke="#060a09" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                     <circle cx="38.5" cy="17.5" r="2.6" fill="#060a09"/>
-                    <circle cx="39.3" cy="16.7" r="0.9" fill="#ffffff"/>
-                    <path d="M41 25L45.5 23.5" stroke="#060a09" stroke-width="2.2" stroke-linecap="round"/>
                 </svg>
-                Trex<span>IPTV</span>
+                <span style="color: #fff; font-weight: 800;">TREX</span>
             </a>
-            <nav aria-label="Primary Navigation">
-                <ul class="nav-links">
-                    <li><a href="#subscriptions">Subscriptions 2027</a></li>
-                    <li><a href="#reseller">Reseller Panel 2027</a></li>
-                    <li><a href="#channels">Channels &amp; Sports</a></li>
-                    <li><a href="#setup">Device Setup</a></li>
-                    <li><a href="#blog">Blog 2027</a></li>
-                    <li><a href="#faq">FAQ</a></li>
-                </ul>
-            </nav>
-            <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+
+            <!-- زر Hamburger -->
+            <button class="menu-btn" id="openMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
     </header>
+
+    <!-- =========================================
+         SIDEBAR (القائمة الجانبية المنسدلة)
+    ========================================= -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <button class="sidebar-close" id="closeMenu"><i class="fa-solid fa-xmark"></i></button>
+        
+        <div class="sidebar-logo">
+            <svg style="width:60px; height:60px;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M35 8C25.5 8 19 14 19 22.5V27H14C11.2 27 9 29.2 9 32V36.5H20.5V41H14.5V45H21.5V54H28V44.5H33.5V54H40V41.5L47 36.5C51.2 33.5 53 28.8 53 23.5C53 14.5 45.2 8 35 8Z" fill="#fff"/>
+            </svg>
+        </div>
+
+        <ul class="sidebar-nav">
+            <li><a href="#top" class="side-link"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="#subscriptions" class="side-link"><i class="fa-solid fa-chevron-right"></i> Pricing</a></li>
+            <li><a href="#setup" class="side-link"><i class="fa-solid fa-chevron-right"></i> Setup Guide</a></li>
+            <li><a href="#channels" class="side-link"><i class="fa-solid fa-chevron-right"></i> Channels List</a></li>
+            <li><a href="#reseller" class="side-link"><i class="fa-solid fa-chevron-right"></i> Reseller</a></li>
+            <li><a href="#blog" class="side-link"><i class="fa-solid fa-chevron-right"></i> Blog</a></li>
+            <li><a href="#faq" class="side-link"><i class="fa-solid fa-chevron-right"></i> FAQ</a></li>
+        </ul>
+    </aside>
 
     <main id="top">
         <!-- HERO: OFFICIAL 2027 -->
         <section class="hero">
             <div class="container">
-                <div class="hero-emblem">
-                    <svg class="trex-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <path d="M35 8C25.5 8 19 14 19 22.5V27H14C11.2 27 9 29.2 9 32V36.5H20.5V41H14.5V45H21.5V54H28V44.5H33.5V54H40V41.5L47 36.5C51.2 33.5 53 28.8 53 23.5C53 14.5 45.2 8 35 8Z" fill="url(#trexGrad)"/>
-                        <path d="M12 36.5L14.2 33.5L16.5 36.5L18.8 33.5L21 36.5" stroke="#060a09" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="38.5" cy="17.5" r="2.6" fill="#060a09"/>
-                        <circle cx="39.3" cy="16.7" r="0.9" fill="#ffffff"/>
-                        <path d="M41 25L45.5 23.5" stroke="#060a09" stroke-width="2.2" stroke-linecap="round"/>
-                    </svg>
-                </div>
                 <div class="badge"><i class="fa-solid fa-dragon"></i> TREX IPTV OFFICIAL 2027 – THE ULTIMATE IPTV PROVIDER</div>
                 <h1>Trex IPTV Official 2027: Best IPTV Service &amp; <span>Reseller Program</span></h1>
                 <p>
@@ -1180,7 +1091,39 @@
     </footer>
 
     <script>
-        // FAQ Accordion
+        // =========================================
+        // SIDEBAR LOGIC
+        // =========================================
+        const openMenuBtn = document.getElementById('openMenu');
+        const closeMenuBtn = document.getElementById('closeMenu');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        const sideLinks = document.querySelectorAll('.side-link');
+
+        function openSidebar() {
+            sidebar.classList.add('active');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden'; // منع التمرير في الخلفية
+        }
+
+        function closeSidebar() {
+            sidebar.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = ''; // استعادة التمرير
+        }
+
+        openMenuBtn.addEventListener('click', openSidebar);
+        closeMenuBtn.addEventListener('click', closeSidebar);
+        overlay.addEventListener('click', closeSidebar);
+
+        // إغلاق القائمة عند النقر على أي رابط
+        sideLinks.forEach(link => {
+            link.addEventListener('click', closeSidebar);
+        });
+
+        // =========================================
+        // FAQ ACCORDION
+        // =========================================
         document.querySelectorAll('.faq-item').forEach(item => {
             item.querySelector('.faq-q').addEventListener('click', () => {
                 const open = item.classList.contains('open');
@@ -1189,7 +1132,9 @@
             });
         });
 
-        // Blog Filter
+        // =========================================
+        // BLOG FILTER
+        // =========================================
         const filterBtns = document.querySelectorAll('.filter-btn');
         const articles = document.querySelectorAll('#blogGrid article');
 

@@ -128,7 +128,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: #0a0f14; /* لون داكن مطابق للصورة */
+            background: #0a0f14;
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
             padding: 15px 0;
         }
@@ -148,16 +148,6 @@
             letter-spacing: -0.02em;
             color: var(--text-main);
             text-decoration: none;
-        }
-
-        .logo img {
-            height: 40px; /* حجم الشعار */
-            width: auto;
-        }
-
-        /* إخفاء شريط الروابط القديم */
-        .nav-links {
-            display: none; 
         }
 
         /* زر القائمة Hamburger */
@@ -205,10 +195,10 @@
         .sidebar {
             position: fixed;
             top: 0;
-            left: -320px; /* مخفية افتراضياً */
+            left: -320px;
             width: 300px;
             height: 100%;
-            background: #0f172a; /* لون كحلي داكن مطابق للصورة */
+            background: #0f172a;
             z-index: 1002;
             padding: 30px 20px;
             transition: 0.3s ease-in-out;
@@ -237,10 +227,6 @@
             text-align: left;
         }
 
-        .sidebar-logo img {
-            height: 45px;
-        }
-
         .sidebar-nav {
             list-style: none;
             display: flex;
@@ -262,8 +248,8 @@
         }
 
         .sidebar-nav li a:hover {
-            color: var(--accent); /* لون برتقالي عند التمرير */
-            padding-left: 15px; /* حركة بسيطة */
+            color: var(--accent);
+            padding-left: 15px;
         }
 
         .sidebar-nav li a i {
@@ -272,7 +258,7 @@
         }
 
         /* =========================================
-           REST OF THE STYLES (CARDS, SECTIONS)
+           REST OF THE STYLES
         ========================================= */
         .btn {
             display: inline-flex;
@@ -475,7 +461,6 @@
         .footer-grid h4 { margin-bottom: 12px; font-size: 1rem; color: var(--text-main); }
         .footer-grid p, .footer-grid a { color: var(--text-muted); font-size: 0.88rem; text-decoration: none; display: block; margin-bottom: 7px; }
         .footer-grid a:hover { color: var(--primary-bright); }
-        .footer-seo { border-top: 1px solid var(--border); padding-top: 18px; font-size: 0.82rem; color: #5d736c; text-align: center; }
 
         @media (max-width: 820px) {
             section { padding: 50px 0; }
@@ -485,11 +470,10 @@
 <body>
 
     <!-- =========================================
-         HEADER (النمط الجديد المطابق للصورة)
+         HEADER (النمط الجديد)
     ========================================= -->
     <header>
         <div class="container nav-wrap">
-            <!-- الشعار (استبدل الرابط بصورة الشعار الخاصة بك) -->
             <a href="#top" class="logo">
                 <svg class="trex-logo-svg" style="width:40px; height:40px;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
@@ -506,7 +490,6 @@
                 <span style="color: #fff; font-weight: 800;">TREX</span>
             </a>
 
-            <!-- زر Hamburger -->
             <button class="menu-btn" id="openMenu">
                 <i class="fa-solid fa-bars"></i>
             </button>
@@ -514,7 +497,7 @@
     </header>
 
     <!-- =========================================
-         SIDEBAR (القائمة الجانبية المنسدلة)
+         SIDEBAR (القائمة الجانبية)
     ========================================= -->
     <div class="overlay" id="overlay"></div>
     <aside class="sidebar" id="sidebar">
@@ -1058,7 +1041,7 @@
                         </svg>
                         Trex<span>IPTV</span>
                     </a>
-                    <p>The best IPTV service 2027 for Europe, USA, Canada, UK, and Australia. 25,000+ Live Channels and 60,000+ Movies &amp; Series in 4K &amp; 8K quality.</p>
+                    <p>The best IPTV service for 2027 in Europe, USA, Canada, UK, and Australia. Providing 25,000+ Live Channels and 60,000+ Movies &amp; Series in 4K &amp; 8K quality.</p>
                 </div>
                 <div>
                     <h4>Quick Links</h4>
@@ -1082,10 +1065,23 @@
                 </div>
             </div>
 
-            <div class="footer-seo">
-                Free trial is available via WhatsApp (<a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20a%20free%20trial." target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">+212 656 591 625</a>).<br>
-                &copy; 2027 Trex IPTV Official (www.iptvtrex.site). All rights reserved. · Home | Pricing | FAQ | Blog | WhatsApp: +212 656 591 625<br>
-                Trex IPTV 2027 · Best IPTV service 2027 · IPTV Europe USA Canada UK Australia · 25,000+ Live Channels · 60,000+ Movies &amp; Series · 4K 8K · Sports · Reseller program 2027 · 1 credit = 1 month · 120 credits 197€ · 240 credits 387€ · 480 credits 767€ · 600 credits 947€ · 1200 credits 1797€ · 1 Month 17€ · 3 Months 32€ · 6 Months 47€ · 12 Months 70€
+            <!-- الجزء النظيف من الأسفل -->
+            <div class="footer-seo" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--border);">
+                <p style="margin: 0; font-size: 0.9rem;">
+                    Free trial is available via WhatsApp 
+                    (<a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20a%20free%20trial." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright); text-decoration: none;">+212 656 591 625</a>).
+                </p>
+                
+                <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">
+                    &copy; 2027 Trex IPTV Official (www.iptvtrex.site). All rights reserved.
+                </p>
+                
+                <div style="font-size: 0.85rem; color: var(--text-muted); display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+                    <a href="#top" style="color: var(--text-muted); text-decoration: none; transition: 0.2s;">Home</a> | 
+                    <a href="#subscriptions" style="color: var(--text-muted); text-decoration: none; transition: 0.2s;">Pricing</a> | 
+                    <a href="#faq" style="color: var(--text-muted); text-decoration: none; transition: 0.2s;">FAQ</a> | 
+                    <a href="#blog" style="color: var(--text-muted); text-decoration: none; transition: 0.2s;">Blog</a>
+                </div>
             </div>
         </div>
     </footer>
@@ -1103,20 +1099,19 @@
         function openSidebar() {
             sidebar.classList.add('active');
             overlay.classList.add('active');
-            document.body.style.overflow = 'hidden'; // منع التمرير في الخلفية
+            document.body.style.overflow = 'hidden';
         }
 
         function closeSidebar() {
             sidebar.classList.remove('active');
             overlay.classList.remove('active');
-            document.body.style.overflow = ''; // استعادة التمرير
+            document.body.style.overflow = '';
         }
 
         openMenuBtn.addEventListener('click', openSidebar);
         closeMenuBtn.addEventListener('click', closeSidebar);
         overlay.addEventListener('click', closeSidebar);
 
-        // إغلاق القائمة عند النقر على أي رابط
         sideLinks.forEach(link => {
             link.addEventListener('click', closeSidebar);
         });

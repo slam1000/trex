@@ -325,10 +325,16 @@
         }
 
         .hero p {
-            max-width: 820px;
-            margin: 0 auto 28px;
+            max-width: 860px;
+            margin: 0 auto 16px;
             color: var(--text-muted);
             font-size: 1.05rem;
+        }
+
+        .hero-sublead {
+            color: var(--text-main) !important;
+            font-weight: 500;
+            margin-bottom: 28px !important;
         }
 
         .hero-actions {
@@ -364,7 +370,7 @@
         /* Section Headings & Cards */
         .section-head {
             text-align: center;
-            max-width: 780px;
+            max-width: 820px;
             margin: 0 auto 42px;
         }
 
@@ -420,6 +426,61 @@
         .card p {
             color: var(--text-muted);
             font-size: 0.93rem;
+        }
+
+        .step-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            background: var(--grad-btn);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+
+        .feature-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(52, 211, 153, 0.28);
+            color: var(--primary-bright);
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+
+        .cta-banner {
+            margin-top: 32px;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.14) 0%, rgba(12, 20, 18, 0.95) 100%);
+            border: 1px solid rgba(52, 211, 153, 0.35);
+            border-radius: 16px;
+            padding: 24px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .cta-banner-text {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .cta-banner-text i {
+            color: var(--accent);
+            font-size: 1.2rem;
         }
 
         .price-num {
@@ -608,6 +669,7 @@
                 <li><a href="/">Home</a></li>
                 <li><a href="/pricing">Pricing</a></li>
                 <li><a href="/reseller">Reseller</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
                 <li><a href="#profits">Profit Math</a></li>
                 <li><a href="#faq">FAQ</a></li>
             </ul>
@@ -626,7 +688,8 @@
             <li><a href="/" class="side-link">Home</a></li>
             <li><a href="/pricing" class="side-link">Pricing</a></li>
             <li><a href="/reseller" class="side-link">Reseller 2027</a></li>
-            <li><a href="#why-iptv" class="side-link">Why IPTV Reselling?</a></li>
+            <li><a href="#how-it-works" class="side-link">How Does It Work?</a></li>
+            <li><a href="#why-iptv" class="side-link">Why It's Easy to Sell</a></li>
             <li><a href="#profits" class="side-link">Credits &amp; Profits</a></li>
             <li><a href="#faq" class="side-link">FAQ</a></li>
         </ul>
@@ -639,13 +702,16 @@
                 <div class="badge"><i class="fa-solid fa-sack-dollar"></i> MAKE MONEY ONLINE 2027 · TREX IPTV RESELLER</div>
                 <h1>Make Money Online <span>By Reselling IPTV Subscriptions</span></h1>
                 <p>
-                    Looking for a practical way to make money online in <strong>2027</strong>? Reselling <strong>Trex IPTV</strong> subscriptions gives you a high-demand digital product: <strong>25,000+ live channels</strong> and <strong>60,000+ movies &amp; series</strong> in HD, Full HD &amp; 4K with anti-freeze technology, a <strong>1 credit = 1 month</strong> system, and non-expiring credits.
+                    Tired of searching for ways to make money online with no real results? The solution is right in front of you now! Stop wasting your time on complicated methods that require technical expertise or huge capital.
+                </p>
+                <p class="hero-sublead">
+                    We offer you a real, direct opportunity to build a steady daily income stream by reselling IPTV packages (<strong>Reseller Panel</strong>) or marketing our plans and earning instant profits with every customer—backed by <strong>25,000+ live channels</strong> and <strong>60,000+ movies &amp; series</strong> in HD, Full HD &amp; 4K with anti-freeze technology and a <strong>1 credit = 1 month</strong> system.
                 </p>
 
                 <div class="hero-actions">
-                    <a href="#profits" class="btn btn-primary"><i class="fa-solid fa-chart-line"></i> View Credit Packages &amp; Profits</a>
+                    <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20start%20my%20business%20and%20get%20my%20reseller%20panel." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Contact Us on WhatsApp to Get Your Reseller Panel</a>
+                    <a href="#profits" class="btn btn-outline"><i class="fa-solid fa-chart-line"></i> View Credit Packages &amp; Profits</a>
                     <a href="/reseller" class="btn btn-outline">Full Reseller Page 2027</a>
-                    <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20start%20making%20money%20online%20reselling%20subscriptions%20and%20request%20a%2024h%20trial." target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
                 </div>
 
                 <div class="stats-grid">
@@ -657,39 +723,96 @@
             </div>
         </section>
 
-        <!-- WHY IPTV RESELLING -->
-        <section id="why-iptv" class="surface">
+        <!-- HOW DOES IT WORK -->
+        <section id="how-it-works" class="surface">
             <div class="container">
                 <div class="section-head">
-                    <div class="badge"><i class="fa-solid fa-rocket"></i> WHY THIS MODEL WORKS</div>
-                    <h2>Why Reselling Trex IPTV Is Profitable &amp; Scalable</h2>
-                    <p>Year-round demand for live sports, international channels, and on-demand entertainment drives repeat renewals.</p>
+                    <div class="badge"><i class="fa-solid fa-bolt"></i> SIMPLE WORKFLOW</div>
+                    <h2>How Does It Work? It’s Very Simple:</h2>
+                    <p>Launch without technical complexity and start turning customer interest into immediate profit margins.</p>
                 </div>
 
                 <div class="grid-3">
                     <div class="card">
-                        <h3>1. Consistent Year-Round Demand</h3>
-                        <p>Major sports events, live news and entertainment channels, and fresh movies and series keep viewers looking for reliable streaming and renewing their plans.</p>
+                        <span class="step-badge">1</span>
+                        <h3>Get Your Control Panel</h3>
+                        <p>Get your own control panel (or start as an affiliate/marketer for our plans) with instant setup and 24/7 WhatsApp support.</p>
                     </div>
                     <div class="card">
-                        <h3>2. Flexible Credit System</h3>
-                        <p><strong>1 credit = 1 month</strong> of service. Issue 1-month (1 credit), 3-month (3 credits), 6-month (6 credits), or 12-month (12 credits) subscriptions based on what your customers buy.</p>
+                        <span class="step-badge">2</span>
+                        <h3>Pitch &amp; Offer Trials</h3>
+                        <p>Pitch the packages to interested people (friends, acquaintances, or social media groups) and let them test with a 24-hour free trial.</p>
                     </div>
                     <div class="card">
-                        <h3>3. Non-Expiring Credits &amp; 24h Trials</h3>
-                        <p>Your credits never expire, you can offer 24-hour free trials so prospects test stream stability first, and our team provides 24/7 support via WhatsApp.</p>
+                        <span class="step-badge">3</span>
+                        <h3>Activate &amp; Keep Profits</h3>
+                        <p>Activate the customer's subscription in seconds and keep your net profit margin immediately!</p>
+                    </div>
+                </div>
+
+                <div class="cta-banner">
+                    <div class="cta-banner-text">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <span>Contact us now on WhatsApp to start your business and get your reseller panel</span>
+                    </div>
+                    <a href="https://wa.me/212656591625?text=Hello%20Trex%20IPTV%2C%20I%20want%20to%20start%20my%20business%20and%20get%20my%20reseller%20panel." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> Start on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY IT IS EASY TO SELL -->
+        <section id="why-iptv">
+            <div class="container">
+                <div class="section-head">
+                    <div class="badge"><i class="fa-solid fa-rocket"></i> HIGH-DEMAND DIGITAL PRODUCT</div>
+                    <h2>Why Is It Easy for You to Sell Our Plans and Make a Profit?</h2>
+                    <p>Because you are selling a product with massive daily demand, and with a quality that makes customers renew their subscriptions with you automatically:</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card">
+                        <span class="feature-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                        <h3>Buffer-Free Streaming (Anti-Freeze)</h3>
+                        <p>Powerful servers built to handle major live matches and peak hours with smooth playback and 99.9% uptime.</p>
+                    </div>
+                    <div class="card">
+                        <span class="feature-icon"><i class="fa-solid fa-tv"></i></span>
+                        <h3>Superior Picture Quality</h3>
+                        <p>Full support for all resolutions (<strong>4K, FHD, HD, SD</strong>) to fit any internet speed across different household connections.</p>
+                    </div>
+                    <div class="card">
+                        <span class="feature-icon"><i class="fa-solid fa-film"></i></span>
+                        <h3>Huge, Constantly Updated Library</h3>
+                        <p>Over <strong>[10,000]</strong> live channels (sports, entertainment, documentaries, news) — and <strong>25,000+ live channels</strong> on Trex IPTV — plus a library of thousands of subtitled movies and series (<strong>60,000+</strong>) updated daily.</p>
+                    </div>
+                    <div class="card">
+                        <span class="feature-icon"><i class="fa-solid fa-gift"></i></span>
+                        <h3>Free Trials to Close Sales</h3>
+                        <p>We let you give your customers a <strong>24-hour free trial</strong> so they can verify the quality before paying, doubling your conversion rate.</p>
+                    </div>
+                    <div class="card">
+                        <span class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                        <h3>Works on All Devices</h3>
+                        <p>Compatible with <strong>Smart TVs</strong>, <strong>Android and iPhone devices</strong>, <strong>TV Boxes</strong>, Firestick, and <strong>computers</strong>.</p>
+                    </div>
+                    <div class="card">
+                        <span class="feature-icon"><i class="fa-solid fa-coins"></i></span>
+                        <h3>Non-Expiring Credits (1 Credit = 1 Month)</h3>
+                        <p>Your credits never expire, and you can issue 1-month, 3-month, 6-month, or 12-month plans at your own pace.</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- CREDITS & PROFIT PACKAGES -->
-        <section id="profits">
+        <section id="profits" class="surface">
             <div class="container">
                 <div class="section-head">
-                    <div class="badge"><i class="fa-solid fa-coins"></i> RESELLER PACKAGES 2027</div>
-                    <h2>Choose Your Credit Package &amp; Start Selling</h2>
-                    <p>Order directly on WhatsApp to activate your reseller panel and start creating customer lines.</p>
+                    <div class="badge"><i class="fa-solid fa-coins"></i> RESELLER PACKAGES (START YOUR BUSINESS AT THE LOWEST COST)</div>
+                    <h2>Choose the Plan That Fits Your Budget</h2>
+                    <p>Choose the plan that fits your budget—the more credits you get, the lower your cost per subscription and the higher your net profit. Order directly on WhatsApp to activate your reseller panel and start creating customer lines.</p>
                 </div>
 
                 <div class="grid-reseller">
@@ -797,7 +920,7 @@
         </section>
 
         <!-- FAQ -->
-        <section id="faq" class="surface">
+        <section id="faq">
             <div class="container">
                 <div class="section-head">
                     <div class="badge"><i class="fa-solid fa-circle-question"></i> FAQ 2027</div>

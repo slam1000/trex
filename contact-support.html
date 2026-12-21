@@ -12,17 +12,17 @@
     <link rel="apple-touch-icon" href="/favicon.png">
 
     <!-- 2027 SEO Meta Tags -->
-    <title>Trex IPTV Official Contact support | 24/7 Help &amp; 24H Free Trial</title>
-    <meta name="description" content="Trex IPTV Official Contact support: get 24/7 WhatsApp assistance, request a 24H free trial, get device setup help, or explore all Trex IPTV pages.">
-    <meta name="keywords" content="Trex IPTV Official Contact support, Trex IPTV Contact Support, Trex IPTV WhatsApp Support, 24H Free Trial IPTV, IPTV Setup Help, Trex IPTV Reseller Support">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <title>Trex IPTV Official Contact Support | 24/7 Help &amp; 24H Trial</title>
+    <meta name="description" content="Trex IPTV Official Contact Support: 24/7 WhatsApp assistance, 24-hour trial requests, device setup guides, and quick links to pricing and reseller pages.">
+    <meta name="keywords" content="Trex IPTV Official Contact Support, Trex IPTV WhatsApp Support, IPTV Setup Help, Trex IPTV Reseller Support, Trex IPTV FAQ">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="https://www.iptvtrex.site/contact-support">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.iptvtrex.site/contact-support">
-    <meta property="og:title" content="Trex IPTV Official Contact support | 24/7 Help &amp; 24H Free Trial">
-    <meta property="og:description" content="Trex IPTV Official Contact support: 24/7 WhatsApp assistance, 24H free trial requests, device setup help, and quick navigation across all Trex IPTV pages.">
+    <meta property="og:title" content="Trex IPTV Official Contact Support | 24/7 Help &amp; 24H Trial">
+    <meta property="og:description" content="24/7 WhatsApp support, device setup guidance, trial requests, and navigation across Trex IPTV.">
     <meta property="og:site_name" content="Trex IPTV Official">
 
     <!-- JSON-LD Structured Data (2027) -->
@@ -34,8 +34,23 @@
           "@type": "ContactPage",
           "@id": "https://www.iptvtrex.site/contact-support#contactpage",
           "url": "https://www.iptvtrex.site/contact-support",
-          "name": "Trex IPTV Official Contact support",
-          "description": "Trex IPTV Official Contact support: get 24/7 WhatsApp assistance, request a 24H free trial, ask about plans or reseller credits, and browse all Trex IPTV sections."
+          "name": "Trex IPTV Official Contact Support",
+          "description": "24/7 WhatsApp support, setup help, subscription and reseller inquiries for Trex IPTV.",
+          "isPartOf": {
+            "@id": "https://www.iptvtrex.site/#website"
+          },
+          "about": {
+            "@id": "https://www.iptvtrex.site/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://www.iptvtrex.site/contact-support#breadcrumb"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.iptvtrex.site/#website",
+          "url": "https://www.iptvtrex.site/",
+          "name": "Trex IPTV Official"
         },
         {
           "@type": "Organization",
@@ -49,6 +64,54 @@
             "availableLanguage": ["English", "Arabic", "French", "German", "Dutch", "Spanish"],
             "hoursAvailable": "Mo-Su 00:00-23:59"
           }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.iptvtrex.site/contact-support#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.iptvtrex.site/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact Support",
+              "item": "https://www.iptvtrex.site/contact-support"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.iptvtrex.site/contact-support#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How fast is WhatsApp support available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Support is available 24/7 via WhatsApp at +212600464969 for trials, setup instructions, orders, and reseller inquiries."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get help setting up my IPTV app?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Share your device or app such as Smart TV, Firestick, Android, TiviMate, or IPTV Smarters Pro for step-by-step guidance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where can I check plans and reseller credits?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Visit /pricing for subscription plans or /reseller for wholesale reseller credit packages."
+              }
+            }
+          ]
         }
       ]
     }
@@ -100,9 +163,6 @@
             margin: 0 auto;
         }
 
-        /* =========================================
-           HEADER & NAVIGATION
-        ========================================= */
         header {
             position: sticky;
             top: 0;
@@ -149,9 +209,6 @@
             border-color: var(--primary);
         }
 
-        /* =========================================
-           SIDEBAR
-        ========================================= */
         .overlay {
             position: fixed;
             top: 0;
@@ -237,9 +294,6 @@
             font-size: 0.95rem;
         }
 
-        /* =========================================
-           PAGE CONTENT STYLES
-        ========================================= */
         .page-header {
             padding: 64px 0 38px;
             text-align: center;
@@ -265,6 +319,20 @@
             max-width: 800px;
             margin: 0 auto 24px;
             font-size: 1.05rem;
+        }
+
+        .breadcrumb-nav {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
+
+        .breadcrumb-nav a {
+            color: var(--primary-bright);
+            text-decoration: none;
         }
 
         .badge {
@@ -342,7 +410,6 @@
 
         .section-head p { color: var(--text-muted); }
 
-        /* Page Icon Cards */
         .pages-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -366,11 +433,6 @@
             transform: translateY(-3px);
             border-color: rgba(52, 211, 153, 0.42);
             box-shadow: 0 12px 26px rgba(0, 0, 0, 0.32);
-        }
-
-        .page-card.active-page {
-            border: 2px solid var(--primary);
-            background: linear-gradient(180deg, rgba(16, 185, 129, 0.12) 0%, var(--bg-card) 100%);
         }
 
         .icon-box {
@@ -406,7 +468,6 @@
             gap: 6px;
         }
 
-        /* Support Layout */
         .support-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
@@ -494,7 +555,6 @@
             margin-top: 4px;
         }
 
-        /* FAQ */
         .faq-list { max-width: 880px; margin: 0 auto; }
         .faq-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
         .faq-q { width: 100%; background: none; border: none; color: var(--text-main); padding: 16px 20px; text-align: left; font-weight: 700; font-size: 0.98rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
@@ -505,7 +565,6 @@
         .trust-strip { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-top: 34px; font-size: 0.9rem; color: var(--text-muted); }
         .trust-strip i { color: var(--primary-bright); }
 
-        /* Footer */
         footer { background: #030605; border-top: 1px solid var(--border); padding: 42px 0 24px; text-align: center; }
         footer p { color: var(--text-muted); font-size: 0.86rem; margin-bottom: 10px; }
         footer a { color: var(--text-muted); text-decoration: none; transition: 0.2s; }
@@ -518,7 +577,6 @@
 </head>
 <body>
 
-    <!-- HEADER -->
     <header>
         <div class="container nav-wrap">
             <a href="/" class="logo">
@@ -543,7 +601,6 @@
         </div>
     </header>
 
-    <!-- SIDEBAR -->
     <div class="overlay" id="overlay"></div>
     <aside class="sidebar" id="sidebar">
         <button class="sidebar-close" id="closeMenu" aria-label="Close Navigation Menu"><i class="fa-solid fa-xmark"></i></button>
@@ -565,16 +622,19 @@
     </aside>
 
     <main>
-        <!-- PAGE HEADER -->
         <div class="page-header container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="/">Home</a>
+                <span>/</span>
+                <span>Contact Support</span>
+            </nav>
             <div class="badge"><i class="fa-solid fa-headset"></i> 24/7 CUSTOMER &amp; RESELLER SUPPORT</div>
-            <h1><span>Trex IPTV Official Contact support</span></h1>
+            <h1><span>Trex IPTV Official Contact Support</span></h1>
             <p>
-                Need help with <strong>Trex IPTV</strong> setup, a <strong>24H free trial</strong>, <strong>Trex IPTV 4K</strong> subscription plans, or <strong>Trex IPTV reseller</strong> credits? Reach our <strong>Trex IPTV</strong> team directly on WhatsApp or jump straight to any section using the page icons below.
+                Need help with <strong>Trex IPTV</strong> setup, a <strong>24H trial</strong>, subscription options, or <strong>Trex IPTV reseller</strong> credits? Reach our support team on WhatsApp or jump to any main section below.
             </p>
         </div>
 
-        <!-- OTHER PAGES ICON DIRECTORY -->
         <section id="site-pages" class="surface">
             <div class="container">
                 <div class="section-head">
@@ -601,7 +661,7 @@
                     <a href="/pricing" class="page-card">
                         <span class="icon-box"><i class="fa-solid fa-tags"></i></span>
                         <h3>Pricing Plans</h3>
-                        <p>1, 3, 6, and 12-month subscriptions from 17€ plus reseller credit packs.</p>
+                        <p>Multi-duration subscriptions plus reseller credit packs.</p>
                         <span class="page-link-foot">See Pricing <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
 
@@ -622,7 +682,6 @@
             </div>
         </section>
 
-        <!-- SUPPORT FORM & DIRECT CHANNELS -->
         <section id="support-form">
             <div class="container">
                 <div class="section-head">
@@ -645,9 +704,9 @@
                             <div class="form-group">
                                 <label for="supportTopic">How Can We Help?</label>
                                 <select id="supportTopic" class="form-control">
-                                    <option value="24H Free Trial Request">24H Free Trial Request</option>
+                                    <option value="24H Trial Request">24H Trial Request</option>
                                     <option value="Device Setup & App Help">Device Setup &amp; App Help</option>
-                                    <option value="Subscription Plan Order">Subscription Plan Order (17€ - 70€)</option>
+                                    <option value="Subscription Plan Inquiry">Subscription Plan Inquiry</option>
                                     <option value="Reseller Panel & Credits">Reseller Panel &amp; Credits</option>
                                     <option value="Technical & Playback Support">Technical &amp; Playback Support</option>
                                 </select>
@@ -680,7 +739,7 @@
                             </li>
                             <li>
                                 <i class="fa-solid fa-gift"></i>
-                                <div><strong>24-Hour Free Trial:</strong> Test live channels and VOD on your device before ordering.</div>
+                                <div><strong>24-Hour Trial:</strong> Test live channels and VOD on your device before ordering.</div>
                             </li>
                             <li>
                                 <i class="fa-solid fa-tv"></i>
@@ -693,8 +752,8 @@
                         </ul>
 
                         <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px;">
-                            <a href="https://wa.me/212600464969?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20a%2024h%20free%20trial." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                <i class="fa-brands fa-whatsapp"></i> Request 24h Free Trial
+                            <a href="https://wa.me/212600464969?text=Hello%20Trex%20IPTV%2C%20I%20would%20like%20a%2024h%20trial." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                <i class="fa-brands fa-whatsapp"></i> Request 24h Trial
                             </a>
                             <a href="https://wa.me/212600464969?text=Hello%20Trex%20IPTV%2C%20I%20need%20setup%20support%20for%20my%20device." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
                                 <i class="fa-solid fa-wrench"></i> Device Setup Assistance
@@ -707,12 +766,11 @@
                     <span><i class="fa-brands fa-whatsapp"></i> 24/7 WhatsApp Support</span>
                     <span><i class="fa-solid fa-bolt"></i> Fast Response</span>
                     <span><i class="fa-solid fa-rotate-left"></i> 7-Day Refund</span>
-                    <span><i class="fa-solid fa-credit-card"></i> Visa · Mastercard · PayPal</span>
+                    <span><i class="fa-solid fa-credit-card"></i> Card &amp; Digital Checkout</span>
                 </div>
             </div>
         </section>
 
-        <!-- SUPPORT FAQ -->
         <section id="faq" class="surface">
             <div class="container">
                 <div class="section-head">
@@ -733,14 +791,13 @@
 
                     <div class="faq-item">
                         <button class="faq-q"><span>Where can I check plans and reseller credits?</span><i class="fa-solid fa-chevron-down"></i></button>
-                        <div class="faq-a">Visit the Pricing page at /pricing for subscription plans or /reseller for wholesale reseller credit packages.</div>
+                        <div class="faq-a">Visit the <a href="/pricing" style="color:var(--primary-bright);">Pricing</a> page for subscription plans or <a href="/reseller" style="color:var(--primary-bright);">Reseller</a> for wholesale reseller credit packages.</div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- FOOTER -->
     <footer>
         <div class="container">
             <p>24/7 Support via WhatsApp (<a href="https://wa.me/212600464969?text=Hello%20Trex%20IPTV%2C%20I%20need%20support." target="_blank" rel="noopener noreferrer" style="color: var(--primary-bright);">+212600464969</a>).</p>
@@ -756,7 +813,6 @@
         </div>
     </footer>
 
-    <!-- SCRIPTS -->
     <script>
         const openMenuBtn = document.getElementById('openMenu');
         const closeMenuBtn = document.getElementById('closeMenu');
